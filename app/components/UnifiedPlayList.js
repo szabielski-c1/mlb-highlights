@@ -1,7 +1,8 @@
 'use client';
 
-import { useState, useEffect, useCallback, useRef } from 'react';
+import { useState, useEffect, useCallback, useRef, useMemo } from 'react';
 import TranscriptEditor from './TranscriptEditor';
+import { convertAndProxyClips } from '@/lib/remotion-utils';
 
 /**
  * Determine if an at-bat is a key play (highlight-worthy)
@@ -376,6 +377,9 @@ export default function UnifiedPlayList({ atBats, gamePk, titleCardUrl }) {
   // Inning transition state - tracks which transitions are active
   // Key: "top-1", "bot-4", etc. Value: true/false
   const [activeTransitions, setActiveTransitions] = useState({});
+
+  // Editor mode: 'quick' for direct generation, 'timeline' for Remotion editor
+  const [editorMode, setEditorMode] = useState('quick');
 
 
   // Video refs and playback state for preview
@@ -1041,6 +1045,80 @@ export default function UnifiedPlayList({ atBats, gamePk, titleCardUrl }) {
     });
   }, []);
 
+  // Build clips for Remotion editor (memoized)
+  const remotionClips = useMemo(() => {
+    // Build clips in the same order as handleGenerateVideo
+    const clipsForGeneration = [];
+
+    // Add title card at the beginning if available
+    if (titleCardUrl) {
+      clipsForGeneration.push({
+        id: 'title-card',
+        videoUrl: titleCardUrl,
+        isTitleCard: true
+      });
+    }
+
+    // Group selected plays by inning for proper ordering
+    const selectedByInning = {};
+    atBats
+      .filter(ab => selectedKeys.has(getAtBatKey(ab)))
+      .forEach(ab => {
+        const inningKey = `${ab.halfInning}-${ab.inning}`;
+        if (!selectedByInning[inningKey]) {
+          selectedByInning[inningKey] = { halfInning: ab.halfInning, inning: ab.inning, plays: [] };
+        }
+        selectedByInning[inningKey].plays.push(ab);
+      });
+
+    // Sort innings chronologically
+    const sortedInningKeys = Object.keys(selectedByInning).sort((a, b) => {
+      const [halfA, innA] = a.split('-');
+      const [halfB, innB] = b.split('-');
+      if (parseInt(innA) !== parseInt(innB)) return parseInt(innA) - parseInt(innB);
+      return halfA === 'top' ? -1 : 1;
+    });
+
+    // Build the final clip list with transitions
+    let isFirstInning = true;
+    for (const inningKey of sortedInningKeys) {
+      const { halfInning, inning, plays } = selectedByInning[inningKey];
+      const transitionKey = getTransitionKey(halfInning, inning);
+
+      // Add transition clip if active, but skip the first one if we have a title card
+      // (title card already serves as the intro, no need for immediate inning transition)
+      if (activeTransitions[transitionKey] && !(isFirstInning && titleCardUrl)) {
+        clipsForGeneration.push({
+          id: `transition-${transitionKey}`,
+          isTransition: true,
+          transitionKey: transitionKey
+        });
+      }
+      isFirstInning = false;
+
+      // Add the plays
+      for (const ab of plays) {
+        const key = getAtBatKey(ab);
+        const video = videoCache[key];
+        const tData = transcriptData[key] || {};
+        const feedType = tData.feedType || getPreferredFeed(ab, video);
+        const videoUrl = getVideoUrlForFeed(video, feedType);
+
+        if (tData.selectedWords?.length > 0 && videoUrl) {
+          clipsForGeneration.push({
+            id: key,
+            videoUrl,
+            transcript: tData.transcript || [],
+            selectedWords: tData.selectedWords || []
+          });
+        }
+      }
+    }
+
+    // Convert to Remotion format with proxied URLs
+    return convertAndProxyClips(clipsForGeneration);
+  }, [atBats, selectedKeys, videoCache, transcriptData, activeTransitions, titleCardUrl]);
+
   // Render a single play row with inline video/transcript when selected
   const renderPlay = (ab, isKeyPlay) => {
     const key = getAtBatKey(ab);
@@ -1304,8 +1382,34 @@ export default function UnifiedPlayList({ atBats, gamePk, titleCardUrl }) {
         </div>
 
         <div className="flex items-center gap-3">
-          {/* Generate video button */}
-          {selectedCount > 0 && (
+          {/* Editor mode toggle */}
+          {selectedCount > 0 && remotionClips.length > 0 && (
+            <div className="flex rounded-lg overflow-hidden border border-gray-600">
+              <button
+                onClick={() => setEditorMode('quick')}
+                className={`px-3 py-1.5 text-sm font-medium transition-colors ${
+                  editorMode === 'quick'
+                    ? 'bg-blue-600 text-white'
+                    : 'bg-gray-700 text-gray-300 hover:bg-gray-600'
+                }`}
+              >
+                Quick
+              </button>
+              <button
+                onClick={() => setEditorMode('studio')}
+                className={`px-3 py-1.5 text-sm font-medium transition-colors ${
+                  editorMode === 'studio'
+                    ? 'bg-purple-600 text-white'
+                    : 'bg-gray-700 text-gray-300 hover:bg-gray-600'
+                }`}
+              >
+                Studio
+              </button>
+            </div>
+          )}
+
+          {/* Generate video button - only show in quick mode */}
+          {selectedCount > 0 && editorMode === 'quick' && (
             <button
               onClick={handleGenerateVideo}
               disabled={totalSelectedDuration < 1 || isGenerating || transcribingCount > 0}
@@ -1343,6 +1447,72 @@ export default function UnifiedPlayList({ atBats, gamePk, titleCardUrl }) {
           <div className="animate-spin rounded-full h-12 w-12 border-4 border-green-500 border-t-transparent mx-auto mb-4" />
           <h3 className="text-lg font-medium mb-2 text-white">Generating your highlight video...</h3>
           <p className="text-gray-400">This may take a few minutes</p>
+        </div>
+      )}
+
+      {/* Remotion Studio (Full Editor) */}
+      {editorMode === 'studio' && remotionClips.length > 0 && !isGenerating && (
+        <div className="mb-6 bg-gray-900 rounded-lg p-6">
+          <div className="text-center">
+            <div className="mb-4">
+              <svg className="w-16 h-16 mx-auto text-purple-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <h3 className="text-xl font-semibold text-white mb-2">Remotion Studio</h3>
+            <p className="text-gray-400 mb-6 max-w-md mx-auto">
+              Open the full Remotion Studio editor with complete timeline controls,
+              zoom, scrubbing, and frame-by-frame editing. Your {remotionClips.length} clips
+              will be loaded automatically.
+            </p>
+            <div className="flex flex-col items-center gap-3">
+              <button
+                onClick={async () => {
+                  try {
+                    // Convert relative URLs to absolute URLs for Studio (runs on different port)
+                    // Studio on port 3001 needs full URLs to access our proxy on port 3000
+                    const clipsForStudio = remotionClips.map(clip => {
+                      let videoUrl = clip.videoUrl;
+
+                      // Make all relative URLs absolute so Studio can access them
+                      if (videoUrl.startsWith('/')) {
+                        videoUrl = `${window.location.origin}${videoUrl}`;
+                      }
+
+                      return { ...clip, videoUrl };
+                    });
+
+                    // Save clips to file for Studio to read
+                    const response = await fetch('/api/studio-clips', {
+                      method: 'POST',
+                      headers: { 'Content-Type': 'application/json' },
+                      body: JSON.stringify({
+                        clips: clipsForStudio,
+                        gameInfo: { gamePk }
+                      })
+                    });
+                    if (!response.ok) throw new Error('Failed to save clips');
+
+                    // Open Remotion Studio in a new tab
+                    // Note: Studio must be running separately via `npm run studio`
+                    window.open('http://localhost:3001', '_blank');
+                  } catch (error) {
+                    console.error('Error launching studio:', error);
+                    alert('Make sure Remotion Studio is running: npm run studio');
+                  }
+                }}
+                className="px-6 py-3 bg-purple-600 hover:bg-purple-500 text-white font-medium rounded-lg flex items-center gap-2 transition-colors"
+              >
+                <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                </svg>
+                Open Remotion Studio
+              </button>
+              <p className="text-xs text-gray-500">
+                Requires Studio to be running: <code className="bg-gray-800 px-2 py-0.5 rounded">npm run studio</code>
+              </p>
+            </div>
+          </div>
         </div>
       )}
 

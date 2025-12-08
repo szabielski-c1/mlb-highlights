@@ -4,634 +4,682 @@
 
    ▲ Next.js 16.0.7 (Turbopack)
    - Local:         http://localhost:3000
-   - Network:       http://192.168.1.186:3000
+   - Network:       http://172.20.10.7:3000
    - Environments: .env.local
 
  ✓ Starting...
- ✓ Ready in 503ms
- GET /game/776847 200 in 1829ms (compile: 1705ms, render: 124ms)
- GET /game/776818 200 in 1864ms (compile: 1740ms, render: 125ms)
- GET /api/game/776847 200 in 1080ms (compile: 569ms, render: 511ms)
- GET /api/game/776818 200 in 1011ms (compile: 492ms, render: 520ms)
- POST /api/game/776847/atbat-video 200 in 626ms (compile: 461ms, render: 165ms)
- POST /api/game/776847/atbat-video 200 in 629ms (compile: 461ms, render: 167ms)
- POST /api/game/776847/atbat-video 200 in 83ms (compile: 3ms, render: 80ms)
- POST /api/game/776847/atbat-video 200 in 84ms (compile: 2ms, render: 82ms)
- POST /api/game/776847/atbat-video 200 in 88ms (compile: 1282µs, render: 87ms)
- POST /api/game/776847/atbat-video 200 in 98ms (compile: 4ms, render: 94ms)
- POST /api/game/776818/atbat-video 200 in 860ms (compile: 447ms, render: 413ms)
- POST /api/game/776818/atbat-video 200 in 875ms (compile: 448ms, render: 426ms)
- POST /api/game/776847/atbat-video 200 in 78ms (compile: 6ms, render: 73ms)
- POST /api/game/776847/atbat-video 200 in 81ms (compile: 1641µs, render: 79ms)
- POST /api/game/776847/atbat-video 200 in 90ms (compile: 2ms, render: 88ms)
- POST /api/game/776847/atbat-video 200 in 98ms (compile: 5ms, render: 93ms)
- POST /api/game/776847/atbat-video 200 in 86ms (compile: 1481µs, render: 85ms)
- POST /api/game/776847/atbat-video 200 in 82ms (compile: 994µs, render: 81ms)
- POST /api/game/776847/atbat-video 200 in 78ms (compile: 2ms, render: 75ms)
- POST /api/game/776847/atbat-video 200 in 83ms (compile: 5ms, render: 78ms)
- POST /api/game/776847/atbat-video 200 in 53ms (compile: 1150µs, render: 52ms)
- POST /api/game/776847/atbat-video 200 in 61ms (compile: 1077µs, render: 60ms)
- POST /api/game/776818/atbat-video 200 in 510ms (compile: 1362µs, render: 509ms)
- POST /api/game/776818/atbat-video 200 in 525ms (compile: 2ms, render: 522ms)
- POST /api/game/776818/atbat-video 200 in 344ms (compile: 1067µs, render: 343ms)
- POST /api/game/776818/atbat-video 200 in 342ms (compile: 965µs, render: 341ms)
- POST /api/game/776818/atbat-video 200 in 506ms (compile: 974µs, render: 505ms)
- POST /api/game/776818/atbat-video 200 in 539ms (compile: 2ms, render: 536ms)
- POST /api/game/776818/atbat-video 200 in 350ms (compile: 3ms, render: 347ms)
- POST /api/game/776818/atbat-video 200 in 326ms (compile: 1209µs, render: 325ms)
- POST /api/game/776818/atbat-video 200 in 269ms (compile: 1514µs, render: 268ms)
- POST /api/game/776818/atbat-video 200 in 265ms (compile: 1323µs, render: 264ms)
- POST /api/game/776818/atbat-video 200 in 465ms (compile: 3ms, render: 462ms)
- POST /api/game/776818/atbat-video 200 in 470ms (compile: 907µs, render: 469ms)
- POST /api/game/776818/atbat-video 200 in 304ms (compile: 3ms, render: 302ms)
- POST /api/game/776818/atbat-video 200 in 405ms (compile: 904µs, render: 404ms)
- GET /game/776847 200 in 52ms (compile: 21ms, render: 30ms)
- GET /api/game/776847 200 in 539ms (compile: 3ms, render: 537ms)
- POST /api/game/776847/atbat-video 200 in 627ms (compile: 6ms, render: 621ms)
- POST /api/game/776847/atbat-video 200 in 630ms (compile: 2ms, render: 628ms)
- POST /api/game/776847/atbat-video 200 in 493ms (compile: 3ms, render: 490ms)
- POST /api/game/776847/atbat-video 200 in 506ms (compile: 5ms, render: 500ms)
- POST /api/game/776847/atbat-video 200 in 470ms (compile: 969µs, render: 469ms)
- POST /api/game/776847/atbat-video 200 in 482ms (compile: 3ms, render: 479ms)
- POST /api/game/776847/atbat-video 200 in 291ms (compile: 2ms, render: 288ms)
- POST /api/game/776847/atbat-video 200 in 287ms (compile: 936µs, render: 286ms)
- POST /api/game/776847/atbat-video 200 in 382ms (compile: 911µs, render: 381ms)
- POST /api/game/776847/atbat-video 200 in 433ms (compile: 1240µs, render: 431ms)
- POST /api/game/776847/atbat-video 200 in 285ms (compile: 8ms, render: 277ms)
- POST /api/game/776847/atbat-video 200 in 297ms (compile: 1511µs, render: 295ms)
- POST /api/game/776847/atbat-video 200 in 736ms (compile: 1029µs, render: 735ms)
- POST /api/game/776847/atbat-video 200 in 795ms (compile: 1259µs, render: 793ms)
- POST /api/game/776847/atbat-video 200 in 344ms (compile: 7ms, render: 338ms)
- POST /api/game/776847/atbat-video 200 in 585ms (compile: 8ms, render: 577ms)
- GET /game/776847 200 in 43ms (compile: 10ms, render: 33ms)
- GET /api/game/776847 200 in 427ms (compile: 3ms, render: 424ms)
- POST /api/game/776847/atbat-video 200 in 123ms (compile: 9ms, render: 114ms)
- POST /api/game/776847/atbat-video 200 in 129ms (compile: 3ms, render: 126ms)
- POST /api/game/776847/atbat-video 200 in 59ms (compile: 1034µs, render: 58ms)
- POST /api/game/776847/atbat-video 200 in 74ms (compile: 2ms, render: 72ms)
- POST /api/game/776847/atbat-video 200 in 53ms (compile: 1678µs, render: 51ms)
- POST /api/game/776847/atbat-video 200 in 56ms (compile: 968µs, render: 55ms)
- POST /api/game/776847/atbat-video 200 in 52ms (compile: 1612µs, render: 50ms)
- POST /api/game/776847/atbat-video 200 in 51ms (compile: 1022µs, render: 50ms)
- POST /api/game/776847/atbat-video 200 in 54ms (compile: 1144µs, render: 53ms)
- POST /api/game/776847/atbat-video 200 in 64ms (compile: 1013µs, render: 63ms)
- POST /api/game/776847/atbat-video 200 in 56ms (compile: 1092µs, render: 54ms)
- POST /api/game/776847/atbat-video 200 in 48ms (compile: 1006µs, render: 47ms)
- POST /api/game/776847/atbat-video 200 in 56ms (compile: 2ms, render: 54ms)
- POST /api/game/776847/atbat-video 200 in 46ms (compile: 893µs, render: 45ms)
- POST /api/game/776847/atbat-video 200 in 56ms (compile: 1676µs, render: 54ms)
- POST /api/game/776847/atbat-video 200 in 55ms (compile: 990µs, render: 54ms)
- ✓ Compiled in 37ms
- ✓ Compiled in 22ms
- ✓ Compiled in 21ms
- ✓ Compiled in 34ms
- POST /api/game/776818/atbat-video 200 in 485ms (compile: 9ms, render: 476ms)
- POST /api/game/776847/atbat-video 200 in 633ms (compile: 4ms, render: 629ms)
- POST /api/game/776847/atbat-video 200 in 425ms (compile: 1958µs, render: 423ms)
- POST /api/game/776818/atbat-video 200 in 1023ms (compile: 6ms, render: 1017ms)
- POST /api/game/776847/atbat-video 200 in 482ms (compile: 1397µs, render: 481ms)
- POST /api/game/776847/atbat-video 200 in 294ms (compile: 1256µs, render: 293ms)
- POST /api/game/776818/atbat-video 200 in 371ms (compile: 12ms, render: 359ms)
- POST /api/game/776818/atbat-video 200 in 272ms (compile: 1824µs, render: 270ms)
- POST /api/game/776847/atbat-video 200 in 392ms (compile: 1391µs, render: 391ms)
- POST /api/game/776847/atbat-video 200 in 324ms (compile: 844µs, render: 323ms)
- POST /api/game/776818/atbat-video 200 in 550ms (compile: 2ms, render: 548ms)
- POST /api/game/776847/atbat-video 200 in 367ms (compile: 1327µs, render: 366ms)
- POST /api/game/776818/atbat-video 200 in 401ms (compile: 3ms, render: 398ms)
- POST /api/game/776818/atbat-video 200 in 358ms (compile: 3ms, render: 356ms)
- POST /api/game/776847/atbat-video 200 in 689ms (compile: 1086µs, render: 688ms)
- POST /api/game/776818/atbat-video 200 in 557ms (compile: 3ms, render: 554ms)
- ✓ Compiled in 50ms
-Transcribing video: 673548-3-bottom-21 https://fastball-clips.mlb.com/776847/home/cd11bf05-d765-3ff5-9b01-1f6404a20bbe.mp4
-Transcribing with Google Cloud STT...
-STT transcription complete: 62 words
-Transcription complete: 62 words, 22.42s
- POST /api/transcribe 200 in 12.5s (compile: 981ms, render: 11.5s)
- GET /game/776847 200 in 183ms (compile: 69ms, render: 114ms)
- GET /api/game/776847 200 in 374ms (compile: 5ms, render: 369ms)
- POST /api/game/776847/atbat-video 200 in 405ms (compile: 10ms, render: 395ms)
- POST /api/game/776847/atbat-video 200 in 406ms (compile: 4ms, render: 403ms)
- POST /api/game/776847/atbat-video 200 in 351ms (compile: 4ms, render: 348ms)
- POST /api/game/776847/atbat-video 200 in 352ms (compile: 1554µs, render: 351ms)
- POST /api/game/776847/atbat-video 200 in 943ms (compile: 2ms, render: 941ms)
- POST /api/game/776847/atbat-video 200 in 938ms (compile: 1942µs, render: 936ms)
- POST /api/game/776847/atbat-video 200 in 325ms (compile: 16ms, render: 309ms)
- POST /api/game/776847/atbat-video 200 in 359ms (compile: 12ms, render: 347ms)
- POST /api/game/776847/atbat-video 200 in 362ms (compile: 4ms, render: 358ms)
- POST /api/game/776847/atbat-video 200 in 598ms (compile: 1133µs, render: 597ms)
- POST /api/game/776847/atbat-video 200 in 639ms (compile: 6ms, render: 633ms)
- POST /api/game/776847/atbat-video 200 in 605ms (compile: 1108µs, render: 604ms)
- POST /api/game/776847/atbat-video 200 in 242ms (compile: 2ms, render: 240ms)
- POST /api/game/776847/atbat-video 200 in 445ms (compile: 3ms, render: 442ms)
- POST /api/game/776847/atbat-video 200 in 368ms (compile: 924µs, render: 367ms)
- POST /api/game/776847/atbat-video 200 in 387ms (compile: 2ms, render: 385ms)
-Transcribing video: 673548-3-bottom-21 https://fastball-clips.mlb.com/776847/home/cd11bf05-d765-3ff5-9b01-1f6404a20bbe.mp4
-Transcribing with ElevenLabs Scribe...
-Transcription error: Error: ElevenLabs API error: 401 - {"detail":{"status":"missing_permissions","message":"The API key you used is missing the permission speech_to_text to execute this operation."}}
-    at transcribeWithElevenLabs (lib/transcription.js:138:11)
-    at async transcribeVideo (lib/transcription.js:265:18)
-    at async POST (app/api/transcribe/route.js:28:20)
-  136 |   if (!response.ok) {
-  137 |     const errorText = await response.text();
-> 138 |     throw new Error(`ElevenLabs API error: ${response.status} - ${errorText}`);
-      |           ^
-  139 |   }
-  140 |
-  141 |   const result = await response.json();
- POST /api/transcribe 500 in 2.8s (compile: 74ms, render: 2.7s)
- GET /game/776847 200 in 79ms (compile: 11ms, render: 68ms)
- GET /api/game/776847 200 in 507ms (compile: 12ms, render: 496ms)
- POST /api/game/776847/atbat-video 200 in 202ms (compile: 4ms, render: 198ms)
- POST /api/game/776847/atbat-video 200 in 218ms (compile: 16ms, render: 202ms)
- POST /api/game/776847/atbat-video 200 in 87ms (compile: 1169µs, render: 86ms)
- POST /api/game/776847/atbat-video 200 in 82ms (compile: 1076µs, render: 81ms)
- POST /api/game/776847/atbat-video 200 in 85ms (compile: 960µs, render: 84ms)
- POST /api/game/776847/atbat-video 200 in 84ms (compile: 903µs, render: 83ms)
- POST /api/game/776847/atbat-video 200 in 90ms (compile: 1343µs, render: 88ms)
- POST /api/game/776847/atbat-video 200 in 113ms (compile: 930µs, render: 112ms)
- POST /api/game/776847/atbat-video 200 in 66ms (compile: 2ms, render: 63ms)
- POST /api/game/776847/atbat-video 200 in 112ms (compile: 1014µs, render: 111ms)
- POST /api/game/776847/atbat-video 200 in 83ms (compile: 1446µs, render: 81ms)
- POST /api/game/776847/atbat-video 200 in 48ms (compile: 909µs, render: 47ms)
- POST /api/game/776847/atbat-video 200 in 57ms (compile: 1190µs, render: 56ms)
- POST /api/game/776847/atbat-video 200 in 50ms (compile: 856µs, render: 49ms)
- POST /api/game/776847/atbat-video 200 in 55ms (compile: 896µs, render: 54ms)
-Transcribing video: 673548-3-bottom-21 https://fastball-clips.mlb.com/776847/home/cd11bf05-d765-3ff5-9b01-1f6404a20bbe.mp4
- POST /api/game/776847/atbat-video 200 in 54ms (compile: 1282µs, render: 53ms)
-Transcribing with ElevenLabs Scribe...
-ElevenLabs transcription complete: 61 words
-Transcription complete: 61 words, 22.50s
- POST /api/transcribe 200 in 3.5s (compile: 1680µs, render: 3.5s)
-Generating rundown video for game 776847 with 8 clips
-Video generated successfully: /var/folders/0n/594j1_716bqcbgv4hghrr4lh0000gn/T/mlb-highlights/776847/rundown-776847.mp4
- POST /api/generate-rundown-video 200 in 90s (compile: 138ms, render: 89s)
- ✓ Compiled in 36ms
- ✓ Compiled in 37ms
- ✓ Compiled in 27ms
- ✓ Compiled in 34ms
- GET /game/776847 200 in 143ms (compile: 65ms, render: 78ms)
- GET /api/game/776847 200 in 461ms (compile: 5ms, render: 457ms)
- POST /api/game/776847/atbat-video 200 in 449ms (compile: 4ms, render: 445ms)
- POST /api/game/776847/atbat-video 200 in 456ms (compile: 9ms, render: 447ms)
- POST /api/game/776847/atbat-video 200 in 400ms (compile: 1337µs, render: 398ms)
- POST /api/game/776847/atbat-video 200 in 408ms (compile: 2ms, render: 405ms)
- POST /api/game/776847/atbat-video 200 in 329ms (compile: 5ms, render: 324ms)
- POST /api/game/776847/atbat-video 200 in 333ms (compile: 2ms, render: 331ms)
- POST /api/game/776847/atbat-video 200 in 294ms (compile: 3ms, render: 290ms)
- POST /api/game/776847/atbat-video 200 in 347ms (compile: 1322µs, render: 346ms)
- POST /api/game/776847/atbat-video 200 in 313ms (compile: 1025µs, render: 312ms)
- POST /api/game/776847/atbat-video 200 in 488ms (compile: 10ms, render: 478ms)
- POST /api/game/776847/atbat-video 200 in 438ms (compile: 1337µs, render: 436ms)
- POST /api/game/776847/atbat-video 200 in 490ms (compile: 2ms, render: 488ms)
- POST /api/game/776847/atbat-video 200 in 319ms (compile: 4ms, render: 315ms)
- POST /api/game/776847/atbat-video 200 in 138ms (compile: 2ms, render: 136ms)
- POST /api/game/776847/atbat-video 200 in 352ms (compile: 962µs, render: 351ms)
- POST /api/game/776847/atbat-video 200 in 401ms (compile: 953µs, render: 400ms)
- POST /api/game/776847/atbat-video 200 in 540ms (compile: 6ms, render: 534ms)
-Generating rundown video for game 776847 with 9 clips + title card
-Adding title card from highlights video...
-Video generated successfully: /var/folders/0n/594j1_716bqcbgv4hghrr4lh0000gn/T/mlb-highlights/776847/rundown-776847.mp4
- POST /api/generate-rundown-video 200 in 113s (compile: 60ms, render: 113s)
- GET /game/776847 200 in 70ms (compile: 18ms, render: 52ms)
- GET /api/game/776847 200 in 457ms (compile: 3ms, render: 454ms)
- POST /api/game/776847/atbat-video 200 in 578ms (compile: 3ms, render: 575ms)
- POST /api/game/776847/atbat-video 200 in 580ms (compile: 6ms, render: 573ms)
- POST /api/game/776847/atbat-video 200 in 438ms (compile: 2ms, render: 436ms)
- POST /api/game/776847/atbat-video 200 in 437ms (compile: 829µs, render: 436ms)
- POST /api/game/776847/atbat-video 200 in 569ms (compile: 5ms, render: 565ms)
- POST /api/game/776847/atbat-video 200 in 582ms (compile: 3ms, render: 580ms)
- POST /api/game/776847/atbat-video 200 in 458ms (compile: 5ms, render: 454ms)
- POST /api/game/776847/atbat-video 200 in 443ms (compile: 2ms, render: 441ms)
- POST /api/game/776847/atbat-video 200 in 364ms (compile: 975µs, render: 363ms)
- POST /api/game/776847/atbat-video 200 in 705ms (compile: 3ms, render: 702ms)
- POST /api/game/776847/atbat-video 200 in 404ms (compile: 1370µs, render: 403ms)
- POST /api/game/776847/atbat-video 200 in 78ms (compile: 2ms, render: 76ms)
- POST /api/game/776847/atbat-video 200 in 378ms (compile: 1533µs, render: 377ms)
- POST /api/game/776847/atbat-video 200 in 396ms (compile: 1238µs, render: 394ms)
- POST /api/game/776847/atbat-video 200 in 443ms (compile: 3ms, render: 441ms)
- POST /api/game/776847/atbat-video 200 in 513ms (compile: 961µs, render: 512ms)
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776847%2Fhome%2Fa1616472-6c09-3e45-9eed-5de2199b1f3e.mp4 200 in 4.0s (compile: 121ms, render: 3.9s)
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776847%2Fhome%2F089c5113-ebcd-3672-9071-4179fabfb6b4.mp4 200 in 4.7s (compile: 128ms, render: 4.6s)
- GET /game/776847 200 in 65ms (compile: 13ms, render: 52ms)
- GET /api/game/776847 200 in 455ms (compile: 3ms, render: 452ms)
- POST /api/game/776847/atbat-video 200 in 419ms (compile: 3ms, render: 415ms)
- POST /api/game/776847/atbat-video 200 in 430ms (compile: 13ms, render: 418ms)
- POST /api/game/776847/atbat-video 200 in 296ms (compile: 2ms, render: 294ms)
- POST /api/game/776847/atbat-video 200 in 287ms (compile: 925µs, render: 286ms)
- POST /api/game/776847/atbat-video 200 in 350ms (compile: 5ms, render: 345ms)
- POST /api/game/776847/atbat-video 200 in 351ms (compile: 3ms, render: 349ms)
- POST /api/game/776847/atbat-video 200 in 443ms (compile: 1684µs, render: 441ms)
- POST /api/game/776847/atbat-video 200 in 450ms (compile: 1036µs, render: 449ms)
- POST /api/game/776847/atbat-video 200 in 327ms (compile: 10ms, render: 317ms)
- POST /api/game/776847/atbat-video 200 in 330ms (compile: 9ms, render: 321ms)
- POST /api/game/776847/atbat-video 200 in 422ms (compile: 978µs, render: 421ms)
- POST /api/game/776847/atbat-video 200 in 456ms (compile: 1324µs, render: 455ms)
- POST /api/game/776847/atbat-video 200 in 494ms (compile: 10ms, render: 484ms)
- POST /api/game/776847/atbat-video 200 in 477ms (compile: 1078µs, render: 476ms)
- POST /api/game/776847/atbat-video 200 in 452ms (compile: 3ms, render: 449ms)
- POST /api/game/776847/atbat-video 200 in 560ms (compile: 2ms, render: 557ms)
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776847%2Fhome%2Fa1616472-6c09-3e45-9eed-5de2199b1f3e.mp4 200 in 3.1s (compile: 10ms, render: 3.1s)
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776847%2Fhome%2F089c5113-ebcd-3672-9071-4179fabfb6b4.mp4 200 in 5.2s (compile: 3ms, render: 5.2s)
- POST /api/game/776847/atbat-video 200 in 826ms (compile: 8ms, render: 818ms)
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776847%2Fhome%2Fa1616472-6c09-3e45-9eed-5de2199b1f3e.mp4 200 in 3.0s (compile: 1401µs, render: 3.0s)
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776847%2Fhome%2F089c5113-ebcd-3672-9071-4179fabfb6b4.mp4 200 in 2.6s (compile: 1215µs, render: 2.6s)
-Generating rundown video for game 776847 with 9 clips + title card
-Adding title card from highlights video...
-Video generated successfully: /var/folders/0n/594j1_716bqcbgv4hghrr4lh0000gn/T/mlb-highlights/776847/rundown-776847.mp4
- POST /api/generate-rundown-video 200 in 2.1min (compile: 50ms, render: 2.1min)
- GET /game/776847 200 in 64ms (compile: 15ms, render: 50ms)
- GET /api/game/776847 200 in 512ms (compile: 3ms, render: 509ms)
- POST /api/game/776847/atbat-video 200 in 616ms (compile: 6ms, render: 611ms)
- POST /api/game/776847/atbat-video 200 in 616ms (compile: 9ms, render: 607ms)
- POST /api/game/776847/atbat-video 200 in 360ms (compile: 2ms, render: 357ms)
- POST /api/game/776847/atbat-video 200 in 376ms (compile: 3ms, render: 373ms)
- POST /api/game/776847/atbat-video 200 in 336ms (compile: 1101µs, render: 335ms)
- POST /api/game/776847/atbat-video 200 in 342ms (compile: 1112µs, render: 341ms)
- POST /api/game/776847/atbat-video 200 in 1054ms (compile: 8ms, render: 1046ms)
- POST /api/game/776847/atbat-video 200 in 1051ms (compile: 1194µs, render: 1050ms)
- POST /api/game/776847/atbat-video 200 in 280ms (compile: 6ms, render: 273ms)
- POST /api/game/776847/atbat-video 200 in 558ms (compile: 2ms, render: 555ms)
- POST /api/game/776847/atbat-video 200 in 333ms (compile: 1048µs, render: 332ms)
- POST /api/game/776847/atbat-video 200 in 92ms (compile: 2ms, render: 90ms)
- POST /api/game/776847/atbat-video 200 in 522ms (compile: 1021µs, render: 521ms)
- POST /api/game/776847/atbat-video 200 in 568ms (compile: 1946µs, render: 566ms)
- POST /api/game/776847/atbat-video 200 in 610ms (compile: 4ms, render: 606ms)
- POST /api/game/776847/atbat-video 200 in 790ms (compile: 1390µs, render: 788ms)
- GET /game/776847 200 in 66ms (compile: 11ms, render: 55ms)
- GET /api/game/776847 200 in 513ms (compile: 4ms, render: 509ms)
- POST /api/game/776847/atbat-video 200 in 282ms (compile: 4ms, render: 278ms)
- POST /api/game/776847/atbat-video 200 in 286ms (compile: 10ms, render: 276ms)
- POST /api/game/776847/atbat-video 200 in 65ms (compile: 1535µs, render: 64ms)
- POST /api/game/776847/atbat-video 200 in 69ms (compile: 839µs, render: 68ms)
- POST /api/game/776847/atbat-video 200 in 64ms (compile: 957µs, render: 63ms)
- POST /api/game/776847/atbat-video 200 in 63ms (compile: 915µs, render: 63ms)
- POST /api/game/776847/atbat-video 200 in 54ms (compile: 1155µs, render: 52ms)
- POST /api/game/776847/atbat-video 200 in 52ms (compile: 1250µs, render: 51ms)
- POST /api/game/776847/atbat-video 200 in 48ms (compile: 4ms, render: 44ms)
- POST /api/game/776847/atbat-video 200 in 83ms (compile: 907µs, render: 82ms)
- POST /api/game/776847/atbat-video 200 in 52ms (compile: 1268µs, render: 51ms)
- POST /api/game/776847/atbat-video 200 in 53ms (compile: 1187µs, render: 51ms)
- POST /api/game/776847/atbat-video 200 in 59ms (compile: 852µs, render: 59ms)
- POST /api/game/776847/atbat-video 200 in 50ms (compile: 825µs, render: 49ms)
- POST /api/game/776847/atbat-video 200 in 62ms (compile: 1708µs, render: 61ms)
- POST /api/game/776847/atbat-video 200 in 49ms (compile: 1062µs, render: 48ms)
- POST /api/game/776847/atbat-video 200 in 512ms (compile: 10ms, render: 502ms)
-Generating rundown video for game 776847 with 9 clips + title card
-Adding title card from highlights video...
-Video generated successfully: /var/folders/0n/594j1_716bqcbgv4hghrr4lh0000gn/T/mlb-highlights/776847/rundown-776847.mp4
- POST /api/generate-rundown-video 200 in 118s (compile: 60ms, render: 118s)
- GET /game/776847 200 in 67ms (compile: 14ms, render: 53ms)
- GET /api/game/776847 200 in 335ms (compile: 4ms, render: 332ms)
- POST /api/game/776847/atbat-video 200 in 380ms (compile: 8ms, render: 372ms)
- POST /api/game/776847/atbat-video 200 in 381ms (compile: 2ms, render: 379ms)
- POST /api/game/776847/atbat-video 200 in 287ms (compile: 927µs, render: 286ms)
- POST /api/game/776847/atbat-video 200 in 293ms (compile: 1298µs, render: 291ms)
- POST /api/game/776847/atbat-video 200 in 427ms (compile: 6ms, render: 421ms)
- POST /api/game/776847/atbat-video 200 in 428ms (compile: 14ms, render: 414ms)
- POST /api/game/776847/atbat-video 200 in 334ms (compile: 2ms, render: 332ms)
- POST /api/game/776847/atbat-video 200 in 330ms (compile: 1097µs, render: 329ms)
- POST /api/game/776847/atbat-video 200 in 299ms (compile: 10ms, render: 288ms)
- POST /api/game/776847/atbat-video 200 in 334ms (compile: 1268µs, render: 333ms)
- POST /api/game/776847/atbat-video 200 in 437ms (compile: 2ms, render: 435ms)
- POST /api/game/776847/atbat-video 200 in 460ms (compile: 1133µs, render: 459ms)
- POST /api/game/776847/atbat-video 200 in 414ms (compile: 2ms, render: 412ms)
- POST /api/game/776847/atbat-video 200 in 361ms (compile: 932µs, render: 360ms)
- POST /api/game/776847/atbat-video 200 in 326ms (compile: 1924µs, render: 324ms)
- POST /api/game/776847/atbat-video 200 in 461ms (compile: 4ms, render: 457ms)
- POST /api/game/776847/atbat-video 200 in 511ms (compile: 14ms, render: 497ms)
- GET / 200 in 424ms (compile: 398ms, render: 26ms)
- GET /api/schedule?date=2025-12-04 200 in 345ms (compile: 86ms, render: 259ms)
- GET /api/schedule?date=2025-12-04 200 in 50ms (compile: 5ms, render: 45ms)
- GET /api/schedule?date=2025-08-06 200 in 371ms (compile: 3ms, render: 368ms)
- GET /game/776847 200 in 36ms (compile: 9ms, render: 28ms)
- GET /api/game/776847 200 in 435ms (compile: 3ms, render: 432ms)
- GET /api/game/776847 200 in 207ms (compile: 3ms, render: 204ms)
- POST /api/game/776847/atbat-video 200 in 505ms (compile: 917µs, render: 504ms)
- POST /api/game/776847/atbat-video 200 in 297ms (compile: 1199µs, render: 296ms)
- POST /api/game/776847/atbat-video 200 in 512ms (compile: 3ms, render: 509ms)
- POST /api/game/776847/atbat-video 200 in 503ms (compile: 2ms, render: 501ms)
- POST /api/game/776847/atbat-video 200 in 505ms (compile: 5ms, render: 500ms)
- POST /api/game/776847/atbat-video 200 in 508ms (compile: 1135µs, render: 506ms)
- POST /api/game/776847/atbat-video 200 in 299ms (compile: 3ms, render: 296ms)
- POST /api/game/776847/atbat-video 200 in 294ms (compile: 894µs, render: 293ms)
- POST /api/game/776847/atbat-video 200 in 302ms (compile: 967µs, render: 301ms)
- POST /api/game/776847/atbat-video 200 in 276ms (compile: 1030µs, render: 275ms)
- POST /api/game/776847/atbat-video 200 in 285ms (compile: 4ms, render: 282ms)
- POST /api/game/776847/atbat-video 200 in 296ms (compile: 3ms, render: 293ms)
- POST /api/game/776847/atbat-video 200 in 425ms (compile: 4ms, render: 422ms)
- POST /api/game/776847/atbat-video 200 in 484ms (compile: 1468µs, render: 483ms)
- POST /api/game/776847/atbat-video 200 in 308ms (compile: 1082µs, render: 307ms)
- POST /api/game/776847/atbat-video 200 in 289ms (compile: 3ms, render: 287ms)
- POST /api/game/776847/atbat-video 200 in 804ms (compile: 2ms, render: 802ms)
- POST /api/game/776847/atbat-video 200 in 88ms (compile: 1542µs, render: 86ms)
- POST /api/game/776847/atbat-video 200 in 316ms (compile: 961µs, render: 315ms)
- POST /api/game/776847/atbat-video 200 in 155ms (compile: 1078µs, render: 154ms)
- POST /api/game/776847/atbat-video 200 in 397ms (compile: 2ms, render: 394ms)
- POST /api/game/776847/atbat-video 200 in 311ms (compile: 886µs, render: 310ms)
- POST /api/game/776847/atbat-video 200 in 283ms (compile: 1132µs, render: 282ms)
- POST /api/game/776847/atbat-video 200 in 448ms (compile: 2ms, render: 445ms)
- POST /api/game/776847/atbat-video 200 in 558ms (compile: 11ms, render: 547ms)
-Generating rundown video for game 776847 with 9 clips + title card
-Adding title card from highlights video...
-Video generated successfully: /var/folders/0n/594j1_716bqcbgv4hghrr4lh0000gn/T/mlb-highlights/776847/rundown-776847.mp4
- POST /api/generate-rundown-video 200 in 2.1min (compile: 57ms, render: 2.1min)
-Generating rundown video for game 776847 with 9 clips + title card
-Adding title card from highlights video...
-Video generated successfully: /var/folders/0n/594j1_716bqcbgv4hghrr4lh0000gn/T/mlb-highlights/776847/rundown-776847.mp4
- POST /api/generate-rundown-video 200 in 109s (compile: 14ms, render: 109s)
- GET /game/775296 200 in 41ms (compile: 15ms, render: 26ms)
- POST /api/game/776847/atbat-video 200 in 1198ms (compile: 13ms, render: 1186ms)
-Transcribing video: 641584-3-top-16 https://fastball-clips.mlb.com/776847/home/5c746316-ee1a-3ab1-a765-bdc45cad8a5d.mp4
-Transcribing with ElevenLabs Scribe...
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776847%2Fhome%2F5c746316-ee1a-3ab1-a765-bdc45cad8a5d.mp4 200 in 2.2s (compile: 3ms, render: 2.2s)
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776847%2Fhome%2F5c746316-ee1a-3ab1-a765-bdc45cad8a5d.mp4 200 in 975ms (compile: 1442µs, render: 974ms)
-ElevenLabs transcription complete: 50 words
-Transcription complete: 50 words, 11.63s
- POST /api/transcribe 200 in 3.5s (compile: 14ms, render: 3.5s)
- GET / 200 in 28ms (compile: 7ms, render: 21ms)
- GET /api/schedule?date=2025-12-05 200 in 617ms (compile: 12ms, render: 605ms)
- GET /api/schedule?date=2025-12-05 200 in 118ms (compile: 2ms, render: 116ms)
- GET /api/schedule?date=2025-08-28 200 in 433ms (compile: 5ms, render: 428ms)
- GET /game/776560 200 in 16ms (compile: 6ms, render: 10ms)
- GET /api/game/776560 200 in 444ms (compile: 9ms, render: 435ms)
- GET /api/game/776560 200 in 189ms (compile: 898µs, render: 188ms)
- POST /api/game/776560/atbat-video 200 in 671ms (compile: 8ms, render: 664ms)
- POST /api/game/776560/atbat-video 200 in 674ms (compile: 4ms, render: 670ms)
- POST /api/game/776560/atbat-video 200 in 484ms (compile: 1565µs, render: 483ms)
- POST /api/game/776560/atbat-video 200 in 912ms (compile: 9ms, render: 903ms)
- POST /api/game/776560/atbat-video 200 in 988ms (compile: 8ms, render: 979ms)
- POST /api/game/776560/atbat-video 200 in 977ms (compile: 913µs, render: 976ms)
- POST /api/game/776560/atbat-video 200 in 225ms (compile: 2ms, render: 223ms)
- POST /api/game/776560/atbat-video 200 in 150ms (compile: 959µs, render: 149ms)
- POST /api/game/776560/atbat-video 200 in 148ms (compile: 1185µs, render: 147ms)
- POST /api/game/776560/atbat-video 200 in 302ms (compile: 1638µs, render: 300ms)
- POST /api/game/776560/atbat-video 200 in 313ms (compile: 1227µs, render: 312ms)
- POST /api/game/776560/atbat-video 200 in 315ms (compile: 3ms, render: 312ms)
- POST /api/game/776560/atbat-video 200 in 1198ms (compile: 2ms, render: 1196ms)
- POST /api/game/776560/atbat-video 200 in 1199ms (compile: 13ms, render: 1185ms)
- POST /api/game/776560/atbat-video 200 in 1195ms (compile: 7ms, render: 1188ms)
- POST /api/game/776560/atbat-video 200 in 597ms (compile: 2ms, render: 595ms)
- POST /api/game/776560/atbat-video 200 in 661ms (compile: 4ms, render: 657ms)
- POST /api/game/776560/atbat-video 200 in 657ms (compile: 826µs, render: 656ms)
- POST /api/game/776560/atbat-video 200 in 164ms (compile: 1355µs, render: 162ms)
- POST /api/game/776560/atbat-video 200 in 231ms (compile: 3ms, render: 228ms)
- POST /api/game/776560/atbat-video 200 in 164ms (compile: 4ms, render: 161ms)
- POST /api/game/776560/atbat-video 200 in 681ms (compile: 3ms, render: 678ms)
- POST /api/game/776560/atbat-video 200 in 679ms (compile: 3ms, render: 676ms)
- POST /api/game/776560/atbat-video 200 in 682ms (compile: 1125µs, render: 681ms)
-Transcribing video: 656941-7-bottom-66 https://fastball-clips.mlb.com/776560/home/b47d564f-34cb-3acb-9a37-0a23b675b5ca.mp4
-Transcribing video: 656941-5-bottom-48 https://fastball-clips.mlb.com/776560/home/53f95ea4-cee0-3613-adcd-470b2b29864f.mp4
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 200 in 841ms (compile: 4ms, render: 838ms)
-Transcribing video: 592663-1-bottom-11 https://fastball-clips.mlb.com/776560/home/b7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 1729ms (compile: 4ms, render: 1725ms)
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fe980569c-1f20-3168-b9d7-989abf33a4ce.mp4 200 in 2.0s (compile: 4ms, render: 2.0s)
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 200 in 2.2s (compile: 1737µs, render: 2.2s)
-Transcribing with ElevenLabs Scribe...
-Transcribing with ElevenLabs Scribe...
-Transcribing with ElevenLabs Scribe...
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F53f95ea4-cee0-3613-adcd-470b2b29864f.mp4 200 in 876ms (compile: 1384µs, render: 875ms)
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Ffd71e76b-b956-3f99-877f-bf00852f5ac5.mp4 200 in 1344ms (compile: 1279µs, render: 1343ms)
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 200 in 594ms (compile: 1679µs, render: 592ms)
-ElevenLabs transcription complete: 32 words
-Transcription complete: 32 words, 32.86s
- POST /api/transcribe 200 in 3.8s (compile: 3ms, render: 3.8s)
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Faway%2F1316b1ae-372e-3c23-ba37-5d258d03da03.mp4 200 in 1627ms (compile: 1130µs, render: 1626ms)
-Transcribing video: 596146-1-bottom-14 https://fastball-clips.mlb.com/776560/home/e980569c-1f20-3168-b9d7-989abf33a4ce.mp4
-ElevenLabs transcription complete: 49 words
-Transcription complete: 49 words, 28.82s
- POST /api/transcribe 200 in 3.0s (compile: 1647µs, render: 3.0s)
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb47d564f-34cb-3acb-9a37-0a23b675b5ca.mp4 200 in 975ms (compile: 1352µs, render: 974ms)
-Transcribing video: 656941-4-bottom-36 https://fastball-clips.mlb.com/776560/home/fd71e76b-b956-3f99-877f-bf00852f5ac5.mp4
-ElevenLabs transcription complete: 53 words
-Transcription complete: 53 words, 31.28s
- POST /api/transcribe 200 in 4.3s (compile: 1510µs, render: 4.3s)
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 620ms (compile: 1500µs, render: 619ms)
-Transcribing video: 656941-1-bottom-9 https://fastball-clips.mlb.com/776560/home/2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 200 in 993ms (compile: 1082µs, render: 992ms)
-Transcribing with ElevenLabs Scribe...
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fe980569c-1f20-3168-b9d7-989abf33a4ce.mp4 200 in 1542ms (compile: 1374µs, render: 1541ms)
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F53f95ea4-cee0-3613-adcd-470b2b29864f.mp4 200 in 1018ms (compile: 1350µs, render: 1017ms)
-Transcribing with ElevenLabs Scribe...
-Transcribing with ElevenLabs Scribe...
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Ffd71e76b-b956-3f99-877f-bf00852f5ac5.mp4 200 in 952ms (compile: 1431µs, render: 950ms)
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb47d564f-34cb-3acb-9a37-0a23b675b5ca.mp4 200 in 699ms (compile: 4ms, render: 695ms)
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Faway%2F1316b1ae-372e-3c23-ba37-5d258d03da03.mp4 200 in 732ms (compile: 1580µs, render: 731ms)
-ElevenLabs transcription complete: 35 words
-Transcription complete: 35 words, 25.22s
- POST /api/transcribe 200 in 2.7s (compile: 1144µs, render: 2.7s)
-Transcribing video: 547180-3-bottom-25 https://fastball-clips.mlb.com/776560/home/9439988b-2214-371d-8a04-0fbbe20e5933.mp4
-ElevenLabs transcription complete: 36 words
-Transcription complete: 36 words, 31.87s
- POST /api/transcribe 200 in 2.8s (compile: 1201µs, render: 2.8s)
-Transcribing video: 621566-6-top-51 https://fastball-clips.mlb.com/776560/away/1316b1ae-372e-3c23-ba37-5d258d03da03.mp4
-ElevenLabs transcription complete: 44 words
-Transcription complete: 44 words, 31.49s
- POST /api/transcribe 200 in 2.6s (compile: 1071µs, render: 2.6s)
-Transcribing with ElevenLabs Scribe...
-Transcribing with ElevenLabs Scribe...
-ElevenLabs transcription complete: 52 words
-Transcription complete: 52 words, 35.01s
- POST /api/transcribe 200 in 2.1s (compile: 1814µs, render: 2.1s)
-ElevenLabs transcription complete: 73 words
-Transcription complete: 73 words, 31.34s
- POST /api/transcribe 200 in 2.1s (compile: 1253µs, render: 2.1s)
- GET / 200 in 33ms (compile: 6ms, render: 26ms)
- GET /api/schedule?date=2025-12-05 200 in 124ms (compile: 3ms, render: 121ms)
- GET /api/schedule?date=2025-12-05 200 in 31ms (compile: 3ms, render: 27ms)
- GET /api/schedule?date=2025-08-28 200 in 505ms (compile: 11ms, render: 494ms)
- GET /game/776560 200 in 38ms (compile: 17ms, render: 21ms)
- GET /api/game/776560 200 in 376ms (compile: 4ms, render: 372ms)
- GET /api/game/776560 200 in 45ms (compile: 990µs, render: 44ms)
- POST /api/game/776560/atbat-video 200 in 102ms (compile: 4ms, render: 98ms)
- POST /api/game/776560/atbat-video 200 in 117ms (compile: 6ms, render: 111ms)
- POST /api/game/776560/atbat-video 200 in 32ms (compile: 1123µs, render: 31ms)
- POST /api/game/776560/atbat-video 200 in 36ms (compile: 909µs, render: 35ms)
- POST /api/game/776560/atbat-video 200 in 117ms (compile: 1294µs, render: 116ms)
- POST /api/game/776560/atbat-video 200 in 34ms (compile: 2ms, render: 32ms)
- POST /api/game/776560/atbat-video 200 in 35ms (compile: 1490µs, render: 34ms)
- POST /api/game/776560/atbat-video 200 in 33ms (compile: 733µs, render: 32ms)
- POST /api/game/776560/atbat-video 200 in 158ms (compile: 999µs, render: 157ms)
- POST /api/game/776560/atbat-video 200 in 184ms (compile: 1171µs, render: 183ms)
- POST /api/game/776560/atbat-video 200 in 174ms (compile: 905µs, render: 173ms)
- POST /api/game/776560/atbat-video 200 in 30ms (compile: 1615µs, render: 29ms)
- POST /api/game/776560/atbat-video 200 in 35ms (compile: 765µs, render: 34ms)
- POST /api/game/776560/atbat-video 200 in 38ms (compile: 1121µs, render: 37ms)
- POST /api/game/776560/atbat-video 200 in 33ms (compile: 1479µs, render: 31ms)
- POST /api/game/776560/atbat-video 200 in 33ms (compile: 961µs, render: 32ms)
- POST /api/game/776560/atbat-video 200 in 26ms (compile: 1263µs, render: 24ms)
- POST /api/game/776560/atbat-video 200 in 32ms (compile: 970µs, render: 31ms)
- POST /api/game/776560/atbat-video 200 in 39ms (compile: 2ms, render: 37ms)
- POST /api/game/776560/atbat-video 200 in 33ms (compile: 893µs, render: 32ms)
- POST /api/game/776560/atbat-video 200 in 28ms (compile: 942µs, render: 27ms)
- POST /api/game/776560/atbat-video 200 in 35ms (compile: 1229µs, render: 34ms)
- POST /api/game/776560/atbat-video 200 in 44ms (compile: 1195µs, render: 42ms)
- POST /api/game/776560/atbat-video 200 in 31ms (compile: 1489µs, render: 30ms)
- POST /api/game/776560/atbat-video 200 in 1348ms (compile: 4ms, render: 1344ms)
-Transcribing video: 595777-1-top-0 https://fastball-clips.mlb.com/776560/away/33604e79-8799-3889-8b16-6568b5dcc7df.mp4
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Faway%2F33604e79-8799-3889-8b16-6568b5dcc7df.mp4 200 in 1009ms (compile: 6ms, render: 1003ms)
- GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Faway%2F33604e79-8799-3889-8b16-6568b5dcc7df.mp4 200 in 150ms (compile: 4ms, render: 146ms)
-Transcribing with ElevenLabs Scribe...
-ElevenLabs transcription complete: 0 words
-Transcription complete: 0 words, 11.75s
- POST /api/transcribe 200 in 2.1s (compile: 2ms, render: 2.1s)
-Transcribing video: 656941-1-bottom-9 https://mlb-cuts-diamond.mlb.com/FORGE/2025/2025-08/28/62bd7b8f-2215201e-61934296-csvm-diamondgcp-as
- GET /api/video-proxy?url=https%3A%2F%2Fmlb-cuts-diamond.mlb.com%2FFORGE%2F2025%2F2025-08%2F28%2F62bd7b8f-2215201e-61934296-csvm-diamondgcp-asset_1280x720_59_4000K.mp4 200 in 1679ms (compile: 13ms, render: 1667ms)
-Transcribing with ElevenLabs Scribe...
-ElevenLabs transcription complete: 68 words
-Transcription complete: 68 words, 28.85s
- POST /api/transcribe 200 in 4.0s (compile: 3ms, render: 4.0s)
- GET /api/video-proxy?url=https%3A%2F%2Fmlb-cuts-diamond.mlb.com%2FFORGE%2F2025%2F2025-08%2F28%2F62bd7b8f-2215201e-61934296-csvm-diamondgcp-asset_1280x720_59_4000K.mp4 200 in 5.7s (compile: 4ms, render: 5.7s)
- GET /api/video-proxy?url=https%3A%2F%2Fmlb-cuts-diamond.mlb.com%2FFORGE%2F2025%2F2025-08%2F28%2F62bd7b8f-2215201e-61934296-csvm-diamondgcp-asset_1280x720_59_4000K.mp4 200 in 816ms (compile: 1963µs, render: 814ms)
- GET /game/776560 200 in 61ms (compile: 11ms, render: 50ms)
- GET /api/game/776560 200 in 381ms (compile: 7ms, render: 374ms)
- POST /api/game/776560/atbat-video 200 in 2.5s (compile: 4ms, render: 2.5s)
- POST /api/game/776560/atbat-video 200 in 2.5s (compile: 8ms, render: 2.5s)
- POST /api/game/776560/atbat-video 200 in 753ms (compile: 4ms, render: 749ms)
- POST /api/game/776560/atbat-video 200 in 762ms (compile: 7ms, render: 755ms)
- POST /api/game/776560/atbat-video 200 in 230ms (compile: 1343µs, render: 229ms)
- POST /api/game/776560/atbat-video 200 in 245ms (compile: 2ms, render: 243ms)
- POST /api/game/776560/atbat-video 200 in 375ms (compile: 1645µs, render: 373ms)
- POST /api/game/776560/atbat-video 200 in 386ms (compile: 1987µs, render: 384ms)
- POST /api/game/776560/atbat-video 200 in 739ms (compile: 1446µs, render: 738ms)
- POST /api/game/776560/atbat-video 200 in 746ms (compile: 2ms, render: 744ms)
- POST /api/game/776560/atbat-video 200 in 682ms (compile: 3ms, render: 680ms)
- POST /api/game/776560/atbat-video 200 in 803ms (compile: 5ms, render: 799ms)
- POST /api/game/776560/atbat-video 200 in 248ms (compile: 2ms, render: 245ms)
- POST /api/game/776560/atbat-video 200 in 126ms (compile: 1759µs, render: 124ms)
- POST /api/game/776560/atbat-video 200 in 664ms (compile: 6ms, render: 659ms)
- POST /api/game/776560/atbat-video 200 in 672ms (compile: 3ms, render: 669ms)
- GET /game/776560 200 in 67ms (compile: 48ms, render: 19ms)
- GET /game/776560 200 in 14ms (compile: 1239µs, render: 13ms)
- GET /game/776560 200 in 10ms (compile: 1343µs, render: 9ms)
- GET /game/776560 200 in 11ms (compile: 1188µs, render: 10ms)
- GET /game/776560 200 in 12ms (compile: 1027µs, render: 11ms)
- GET /game/776560 200 in 11ms (compile: 1290µs, render: 10ms)
- GET /game/776560 200 in 10ms (compile: 1072µs, render: 9ms)
- GET /game/776560 200 in 14ms (compile: 1058µs, render: 13ms)
- GET /game/776560 200 in 12ms (compile: 1144µs, render: 11ms)
- GET /game/776560 200 in 12ms (compile: 981µs, render: 11ms)
- GET /game/776560 200 in 10ms (compile: 1355µs, render: 9ms)
- GET /game/776560 200 in 12ms (compile: 1103µs, render: 11ms)
- GET /game/776560 200 in 14ms (compile: 1112µs, render: 13ms)
- GET /game/776560 200 in 17ms (compile: 1153µs, render: 16ms)
- GET /game/776560 200 in 29ms (compile: 3ms, render: 27ms)
- ✓ Compiled in 0ms
- GET /game/776560 200 in 11ms (compile: 1911µs, render: 9ms)
- GET /game/776560 200 in 9ms (compile: 903µs, render: 8ms)
- GET /game/776560 200 in 9ms (compile: 879µs, render: 8ms)
- GET /game/776560 200 in 10ms (compile: 937µs, render: 9ms)
- GET /game/776560 200 in 10ms (compile: 1026µs, render: 9ms)
- GET /game/776560 200 in 11ms (compile: 1063µs, render: 10ms)
- GET /game/776560 200 in 17ms (compile: 976µs, render: 16ms)
- GET /game/776560 200 in 15ms (compile: 3ms, render: 13ms)
- GET /game/776560 200 in 10ms (compile: 1327µs, render: 8ms)
- GET /game/776560 200 in 10ms (compile: 1377µs, render: 9ms)
- GET /game/776560 200 in 12ms (compile: 1424µs, render: 10ms)
- GET /game/776560 200 in 13ms (compile: 1146µs, render: 12ms)
- GET /game/776560 200 in 11ms (compile: 1078µs, render: 10ms)
- GET /game/776560 200 in 13ms (compile: 2ms, render: 11ms)
- GET /game/776560 200 in 13ms (compile: 1070µs, render: 12ms)
- GET /game/776560 200 in 11ms (compile: 989µs, render: 10ms)
- GET /game/776560 200 in 10ms (compile: 1175µs, render: 8ms)
- GET /game/776560 200 in 10ms (compile: 1082µs, render: 9ms)
- GET /game/776560 200 in 11ms (compile: 1088µs, render: 10ms)
- GET /game/776560 200 in 9ms (compile: 994µs, render: 8ms)
- GET /game/776560 200 in 10ms (compile: 1228µs, render: 9ms)
- GET /game/776560 200 in 13ms (compile: 1072µs, render: 12ms)
- GET /game/776560 200 in 11ms (compile: 1341µs, render: 10ms)
- ✓ Compiled in 28ms
- POST /api/game/776560/atbat-video 200 in 133ms (compile: 20ms, render: 113ms)
- POST /api/game/776560/atbat-video 200 in 41ms (compile: 1215µs, render: 40ms)
- POST /api/game/776560/atbat-video 200 in 44ms (compile: 1044µs, render: 43ms)
- POST /api/game/776560/atbat-video 200 in 33ms (compile: 1131µs, render: 32ms)
- POST /api/game/776560/atbat-video 200 in 33ms (compile: 949µs, render: 32ms)
- POST /api/game/776560/atbat-video 200 in 38ms (compile: 1001µs, render: 37ms)
- POST /api/game/776560/atbat-video 200 in 35ms (compile: 1266µs, render: 34ms)
- POST /api/game/776560/atbat-video 200 in 35ms (compile: 1069µs, render: 34ms)
- ✓ Compiled in 30ms
- POST /api/game/776560/atbat-video 200 in 77ms (compile: 2ms, render: 75ms)
- POST /api/game/776560/atbat-video 200 in 42ms (compile: 1090µs, render: 41ms)
- POST /api/game/776560/atbat-video 200 in 32ms (compile: 977µs, render: 31ms)
- POST /api/game/776560/atbat-video 200 in 35ms (compile: 967µs, render: 34ms)
- POST /api/game/776560/atbat-video 200 in 30ms (compile: 897µs, render: 29ms)
- POST /api/game/776560/atbat-video 200 in 32ms (compile: 1052µs, render: 31ms)
- POST /api/game/776560/atbat-video 200 in 32ms (compile: 1039µs, render: 31ms)
- POST /api/game/776560/atbat-video 200 in 31ms (compile: 1022µs, render: 30ms)
- ✓ Compiled in 35ms
- ✓ Compiled in 30ms
- ✓ Compiled in 26ms
- ✓ Compiled in 27ms
- ✓ Compiled in 30ms
- POST /api/game/776560/atbat-video 200 in 663ms (compile: 8ms, render: 656ms)
- POST /api/game/776560/atbat-video 200 in 633ms (compile: 2ms, render: 631ms)
- POST /api/game/776560/atbat-video 200 in 357ms (compile: 2ms, render: 354ms)
- POST /api/game/776560/atbat-video 200 in 318ms (compile: 850µs, render: 317ms)
- POST /api/game/776560/atbat-video 200 in 480ms (compile: 2ms, render: 478ms)
- POST /api/game/776560/atbat-video 200 in 419ms (compile: 2ms, render: 417ms)
- POST /api/game/776560/atbat-video 200 in 217ms (compile: 3ms, render: 214ms)
- POST /api/game/776560/atbat-video 200 in 374ms (compile: 1152µs, render: 372ms)
- ✓ Compiled in 42ms
- ✓ Compiled in 31ms
- GET /game/776560 200 in 127ms (compile: 60ms, render: 67ms)
- GET /api/game/776560 200 in 463ms (compile: 23ms, render: 441ms)
- POST /api/game/776560/atbat-video 200 in 425ms (compile: 1083µs, render: 424ms)
- POST /api/game/776560/atbat-video 200 in 434ms (compile: 3ms, render: 431ms)
- POST /api/game/776560/atbat-video 200 in 425ms (compile: 2ms, render: 423ms)
- POST /api/game/776560/atbat-video 200 in 451ms (compile: 1382µs, render: 450ms)
- POST /api/game/776560/atbat-video 200 in 197ms (compile: 1176µs, render: 196ms)
- POST /api/game/776560/atbat-video 200 in 168ms (compile: 1926µs, render: 166ms)
- POST /api/game/776560/atbat-video 200 in 318ms (compile: 782µs, render: 318ms)
- POST /api/game/776560/atbat-video 200 in 323ms (compile: 1493µs, render: 322ms)
- POST /api/game/776560/atbat-video 200 in 474ms (compile: 3ms, render: 471ms)
- POST /api/game/776560/atbat-video 200 in 471ms (compile: 861µs, render: 470ms)
- POST /api/game/776560/atbat-video 200 in 434ms (compile: 2ms, render: 432ms)
- POST /api/game/776560/atbat-video 200 in 551ms (compile: 836µs, render: 550ms)
- POST /api/game/776560/atbat-video 200 in 231ms (compile: 2ms, render: 228ms)
- POST /api/game/776560/atbat-video 200 in 110ms (compile: 935µs, render: 109ms)
- POST /api/game/776560/atbat-video 200 in 398ms (compile: 854µs, render: 397ms)
- POST /api/game/776560/atbat-video 200 in 396ms (compile: 849µs, render: 395ms)
- GET /api/inning-transition/bot-3 200 in 506ms (compile: 483ms, render: 22ms)
- GET /api/inning-transition/bot-4 200 in 37ms (compile: 11ms, render: 26ms)
- GET /api/inning-transition/bot-5 200 in 28ms (compile: 8ms, render: 20ms)
- GET /api/inning-transition/top-6 200 in 37ms (compile: 6ms, render: 31ms)
- GET /api/inning-transition/bot-7 200 in 26ms (compile: 6ms, render: 20ms)
-Generating rundown video for game 776560 with 8 plays + 5 transitions + title card
-Adding title card from highlights video...
-Added transition: bot-3.mp4
-Added transition: bot-4.mp4
-Added transition: bot-5.mp4
-Added transition: top-6.mp4
-Added transition: bot-7.mp4
- ✓ Compiled in 43ms
- GET /api/inning-transition/bot-1 200 in 85ms (compile: 7ms, render: 78ms)
- ✓ Compiled in 43ms
-Video generated successfully: /var/folders/0n/594j1_716bqcbgv4hghrr4lh0000gn/T/mlb-highlights/776560/rundown-776560.mp4
- POST /api/generate-rundown-video 200 in 108s (compile: 50ms, render: 108s)
- GET /game/776560 200 in 125ms (compile: 66ms, render: 59ms)
- GET /api/game/776560 200 in 327ms (compile: 5ms, render: 322ms)
- POST /api/game/776560/atbat-video 200 in 589ms (compile: 3ms, render: 586ms)
- POST /api/game/776560/atbat-video 200 in 594ms (compile: 6ms, render: 588ms)
- POST /api/game/776560/atbat-video 200 in 667ms (compile: 1017µs, render: 666ms)
- POST /api/game/776560/atbat-video 200 in 678ms (compile: 3ms, render: 674ms)
- POST /api/game/776560/atbat-video 200 in 319ms (compile: 13ms, render: 306ms)
- POST /api/game/776560/atbat-video 200 in 321ms (compile: 7ms, render: 314ms)
- POST /api/game/776560/atbat-video 200 in 302ms (compile: 1442µs, render: 300ms)
- POST /api/game/776560/atbat-video 200 in 299ms (compile: 1330µs, render: 297ms)
- POST /api/game/776560/atbat-video 200 in 411ms (compile: 4ms, render: 407ms)
- POST /api/game/776560/atbat-video 200 in 411ms (compile: 7ms, render: 404ms)
- POST /api/game/776560/atbat-video 200 in 658ms (compile: 1057µs, render: 657ms)
- POST /api/game/776560/atbat-video 200 in 789ms (compile: 915µs, render: 788ms)
- POST /api/game/776560/atbat-video 200 in 155ms (compile: 6ms, render: 149ms)
- POST /api/game/776560/atbat-video 200 in 294ms (compile: 6ms, render: 288ms)
- POST /api/game/776560/atbat-video 200 in 522ms (compile: 861µs, render: 522ms)
- POST /api/game/776560/atbat-video 200 in 521ms (compile: 2ms, render: 519ms)
-Generating rundown video for game 776560 with 8 plays + 6 transitions + title card
-Adding title card from highlights video...
-Added transition: bot-1.mp4
-Added transition: bot-3.mp4
-Added transition: bot-4.mp4
-Added transition: bot-5.mp4
-Added transition: top-6.mp4
-Added transition: bot-7.mp4
-Video generated successfully: /var/folders/0n/594j1_716bqcbgv4hghrr4lh0000gn/T/mlb-highlights/776560/rundown-776560.mp4
- POST /api/generate-rundown-video 200 in 107s (compile: 56ms, render: 107s)
+ ✓ Ready in 3.9s
+ GET /api/game/776878 200 in 3.1s (compile: 665ms, render: 2.5s)
+ GET /game/776560 200 in 2.8s (compile: 2.6s, render: 123ms)
+ GET /game/776878 200 in 2.8s (compile: 2.6s, render: 124ms)
+ GET /api/game/776560 200 in 857ms (compile: 4ms, render: 853ms)
+ POST /api/game/776878/atbat-video 200 in 1781ms (compile: 789ms, render: 992ms)
+ POST /api/game/776878/atbat-video 200 in 1892ms (compile: 789ms, render: 1103ms)
+ POST /api/game/776560/atbat-video 200 in 437ms (compile: 5ms, render: 432ms)
+ POST /api/game/776560/atbat-video 200 in 442ms (compile: 12ms, render: 430ms)
+ POST /api/game/776878/atbat-video 200 in 303ms (compile: 2ms, render: 300ms)
+ POST /api/game/776878/atbat-video 200 in 417ms (compile: 4ms, render: 413ms)
+ POST /api/game/776560/atbat-video 200 in 504ms (compile: 3ms, render: 501ms)
+ POST /api/game/776878/atbat-video 200 in 342ms (compile: 10ms, render: 331ms)
+ POST /api/game/776878/atbat-video 200 in 344ms (compile: 6ms, render: 338ms)
+ POST /api/game/776560/atbat-video 200 in 758ms (compile: 2ms, render: 755ms)
+ POST /api/game/776560/atbat-video 200 in 274ms (compile: 1872µs, render: 272ms)
+ POST /api/game/776560/atbat-video 200 in 62ms (compile: 5ms, render: 58ms)
+ POST /api/game/776878/atbat-video 200 in 325ms (compile: 3ms, render: 322ms)
+ POST /api/game/776878/atbat-video 200 in 513ms (compile: 1399µs, render: 512ms)
+ POST /api/game/776560/atbat-video 200 in 316ms (compile: 1903µs, render: 314ms)
+ POST /api/game/776560/atbat-video 200 in 288ms (compile: 1167µs, render: 287ms)
+ POST /api/game/776878/atbat-video 200 in 113ms (compile: 1982µs, render: 111ms)
+ POST /api/game/776878/atbat-video 200 in 313ms (compile: 4ms, render: 309ms)
+ POST /api/game/776560/atbat-video 200 in 352ms (compile: 5ms, render: 347ms)
+ POST /api/game/776560/atbat-video 200 in 346ms (compile: 1295µs, render: 345ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776878%2Faway%2Fea726b64-dc78-3d71-91af-e855bd92ee7c.mp4 206 in 489ms (compile: 226ms, render: 263ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776878%2Fhome%2Fe10c8bda-5c75-33dd-9b98-1bec73082ffe.mp4 206 in 499ms (compile: 218ms, render: 281ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776878%2Faway%2F232e420a-fe5b-351d-9fa8-ea1c64b87909.mp4 206 in 515ms (compile: 238ms, render: 277ms)
+ POST /api/game/776560/atbat-video 200 in 354ms (compile: 6ms, render: 347ms)
+ POST /api/game/776560/atbat-video 200 in 355ms (compile: 2ms, render: 353ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776878%2Fhome%2Fe10c8bda-5c75-33dd-9b98-1bec73082ffe.mp4 206 in 186ms (compile: 3ms, render: 183ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776878%2Faway%2F232e420a-fe5b-351d-9fa8-ea1c64b87909.mp4 206 in 181ms (compile: 2ms, render: 179ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776878%2Faway%2Fea726b64-dc78-3d71-91af-e855bd92ee7c.mp4 206 in 219ms (compile: 4ms, render: 214ms)
+ POST /api/game/776560/atbat-video 200 in 251ms (compile: 1339µs, render: 250ms)
+ POST /api/game/776560/atbat-video 200 in 272ms (compile: 2ms, render: 270ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776878%2Faway%2F232e420a-fe5b-351d-9fa8-ea1c64b87909.mp4 206 in 236ms (compile: 7ms, render: 229ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776878%2Fhome%2Fe10c8bda-5c75-33dd-9b98-1bec73082ffe.mp4 206 in 331ms (compile: 1314µs, render: 329ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776878%2Faway%2Fea726b64-dc78-3d71-91af-e855bd92ee7c.mp4 206 in 457ms (compile: 3ms, render: 453ms)
+ POST /api/game/776560/atbat-video 200 in 514ms (compile: 20ms, render: 495ms)
+ POST /api/game/776560/atbat-video 200 in 540ms (compile: 28ms, render: 512ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 241ms (compile: 7ms, render: 234ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fe980569c-1f20-3168-b9d7-989abf33a4ce.mp4 206 in 243ms (compile: 3ms, render: 240ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 252ms (compile: 3ms, render: 248ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 267ms (compile: 3ms, render: 264ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Ffd71e76b-b956-3f99-877f-bf00852f5ac5.mp4 206 in 215ms (compile: 4ms, render: 211ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F53f95ea4-cee0-3613-adcd-470b2b29864f.mp4 206 in 207ms (compile: 4ms, render: 204ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Faway%2F1316b1ae-372e-3c23-ba37-5d258d03da03.mp4 206 in 259ms (compile: 1467µs, render: 258ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb47d564f-34cb-3acb-9a37-0a23b675b5ca.mp4 206 in 203ms (compile: 3ms, render: 200ms)
+ GET /api/inning-transition/bot-1 200 in 954ms (compile: 884ms, render: 70ms)
+ GET /api/inning-transition/bot-4 200 in 730ms (compile: 617ms, render: 113ms)
+ GET /api/inning-transition/bot-5 200 in 727ms (compile: 610ms, render: 117ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 272ms (compile: 4ms, render: 267ms)
+ GET /api/inning-transition/bot-7 200 in 550ms (compile: 406ms, render: 144ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fe980569c-1f20-3168-b9d7-989abf33a4ce.mp4 206 in 74ms (compile: 6ms, render: 68ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 244ms (compile: 4ms, render: 240ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb47d564f-34cb-3acb-9a37-0a23b675b5ca.mp4 206 in 101ms (compile: 3ms, render: 98ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F53f95ea4-cee0-3613-adcd-470b2b29864f.mp4 206 in 199ms (compile: 10ms, render: 189ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 207ms (compile: 15ms, render: 192ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Faway%2F1316b1ae-372e-3c23-ba37-5d258d03da03.mp4 206 in 196ms (compile: 1884µs, render: 194ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Ffd71e76b-b956-3f99-877f-bf00852f5ac5.mp4 206 in 230ms (compile: 12ms, render: 218ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 154ms (compile: 7ms, render: 147ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb47d564f-34cb-3acb-9a37-0a23b675b5ca.mp4 206 in 78ms (compile: 9ms, render: 69ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fe980569c-1f20-3168-b9d7-989abf33a4ce.mp4 206 in 118ms (compile: 7ms, render: 111ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 321ms (compile: 4ms, render: 317ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F53f95ea4-cee0-3613-adcd-470b2b29864f.mp4 206 in 326ms (compile: 13ms, render: 312ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 335ms (compile: 16ms, render: 319ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Ffd71e76b-b956-3f99-877f-bf00852f5ac5.mp4 206 in 316ms (compile: 3ms, render: 313ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Faway%2F1316b1ae-372e-3c23-ba37-5d258d03da03.mp4 206 in 499ms (compile: 1028µs, render: 498ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb47d564f-34cb-3acb-9a37-0a23b675b5ca.mp4 206 in 918ms (compile: 1884µs, render: 916ms)
+ POST /api/studio-clips 200 in 109ms (compile: 102ms, render: 7ms)
+ GET /api/studio-clips 200 in 38ms (compile: 16ms, render: 22ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 9ms (compile: 3ms, render: 6ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 252ms (compile: 3ms, render: 248ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 340ms (compile: 1708µs, render: 339ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 227ms (compile: 2ms, render: 225ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 283ms (compile: 2ms, render: 280ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 101ms (compile: 3ms, render: 98ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 169ms (compile: 2ms, render: 167ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 454ms (compile: 3ms, render: 451ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 472ms (compile: 1254µs, render: 470ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 558ms (compile: 3ms, render: 555ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 287ms (compile: 1532µs, render: 286ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 699ms (compile: 2ms, render: 697ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 413ms (compile: 3ms, render: 410ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 77ms (compile: 1497µs, render: 76ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 221ms (compile: 1833µs, render: 219ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 262ms (compile: 14ms, render: 248ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 6.5s (compile: 2ms, render: 6.5s)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 24ms (compile: 3ms, render: 20ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 60ms (compile: 2ms, render: 58ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 48ms (compile: 3ms, render: 45ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 14ms (compile: 1378µs, render: 13ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 32ms (compile: 3ms, render: 29ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 8ms (compile: 2ms, render: 6ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 601ms (compile: 4ms, render: 598ms)
+ GET /api/video-proxy?url=https%3A%2F%2Fmlb-cuts-diamond.mlb.com%2FFORGE%2F2025%2F2025-08%2F28%2F98b65c29-2cde5ace-b643797e-csvm-diamondgcp-asset_1280x720_59_4000K.mp4 200 in 2.3s (compile: 3ms, render: 2.3s)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 196ms (compile: 15ms, render: 181ms)
+ GET /api/video-proxy?url=https%3A%2F%2Fmlb-cuts-diamond.mlb.com%2FFORGE%2F2025%2F2025-08%2F28%2F98b65c29-2cde5ace-b643797e-csvm-diamondgcp-asset_1280x720_59_4000K.mp4 206 in 240ms (compile: 3ms, render: 237ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 358ms (compile: 1621µs, render: 356ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 299ms (compile: 3ms, render: 296ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 295ms (compile: 1451µs, render: 294ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 313ms (compile: 1564µs, render: 312ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 118ms (compile: 2ms, render: 116ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 233ms (compile: 2ms, render: 230ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 134ms (compile: 2ms, render: 132ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 571ms (compile: 1546µs, render: 569ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 584ms (compile: 3ms, render: 580ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 321ms (compile: 2ms, render: 319ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 88ms (compile: 2ms, render: 86ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 211ms (compile: 2ms, render: 209ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 242ms (compile: 2ms, render: 239ms)
+ GET /api/studio-clips 200 in 11ms (compile: 3ms, render: 8ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 12ms (compile: 4ms, render: 8ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 212ms (compile: 2ms, render: 209ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 242ms (compile: 1298µs, render: 241ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 331ms (compile: 1967µs, render: 329ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 195ms (compile: 3ms, render: 192ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 393ms (compile: 1893µs, render: 391ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 87ms (compile: 2ms, render: 84ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 53ms (compile: 2ms, render: 50ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 57ms (compile: 3ms, render: 55ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 75s (compile: 1623µs, render: 75s)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 316ms (compile: 2ms, render: 314ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 15.1s (compile: 3ms, render: 15.1s)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 200ms (compile: 4ms, render: 195ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 553ms (compile: 2ms, render: 550ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 117ms (compile: 3ms, render: 115ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 342ms (compile: 1304µs, render: 341ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 185ms (compile: 8ms, render: 177ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 197ms (compile: 4ms, render: 193ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 79ms (compile: 3ms, render: 77ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 305ms (compile: 1757µs, render: 303ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 231ms (compile: 1668µs, render: 229ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 162ms (compile: 1556µs, render: 161ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 67ms (compile: 1314µs, render: 66ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 294ms (compile: 2ms, render: 291ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 211ms (compile: 11ms, render: 200ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 177ms (compile: 1447µs, render: 175ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 76ms (compile: 3ms, render: 73ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 320ms (compile: 1322µs, render: 319ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 230ms (compile: 11ms, render: 219ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 182ms (compile: 1465µs, render: 181ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 87ms (compile: 2ms, render: 85ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 609ms (compile: 3ms, render: 606ms)
+ GET /api/studio-clips 200 in 21ms (compile: 5ms, render: 15ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 155ms (compile: 2ms, render: 153ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 389ms (compile: 1308µs, render: 388ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 448ms (compile: 60ms, render: 387ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 215ms (compile: 1728µs, render: 213ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 230ms (compile: 1531µs, render: 229ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 121ms (compile: 1286µs, render: 120ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 77ms (compile: 2ms, render: 75ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 127ms (compile: 6ms, render: 121ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 367ms (compile: 1207µs, render: 366ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 197ms (compile: 1183µs, render: 196ms)
+ GET /api/studio-clips 200 in 10ms (compile: 2ms, render: 7ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 8ms (compile: 2ms, render: 6ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 242ms (compile: 2ms, render: 239ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 278ms (compile: 7ms, render: 272ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 260ms (compile: 1879µs, render: 258ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 286ms (compile: 1300µs, render: 284ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 65ms (compile: 1047µs, render: 64ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 119ms (compile: 2ms, render: 117ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 221ms (compile: 3ms, render: 218ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 571ms (compile: 1709µs, render: 570ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 105ms (compile: 1127µs, render: 104ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 81ms (compile: 2ms, render: 79ms)
+ POST /api/studio-clips 200 in 9ms (compile: 3ms, render: 6ms)
+ GET /api/studio-clips 200 in 14ms (compile: 6ms, render: 8ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 14ms (compile: 3ms, render: 11ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 219ms (compile: 2ms, render: 217ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 291ms (compile: 3ms, render: 288ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 242ms (compile: 3ms, render: 240ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 303ms (compile: 1448µs, render: 301ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 71ms (compile: 2ms, render: 68ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 126ms (compile: 3ms, render: 123ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 275ms (compile: 1779µs, render: 273ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 480ms (compile: 1585µs, render: 479ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 50ms (compile: 2ms, render: 48ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 90ms (compile: 1106µs, render: 89ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 67ms (compile: 1831µs, render: 65ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 21ms (compile: 3ms, render: 18ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 15ms (compile: 3ms, render: 12ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 15ms (compile: 2ms, render: 12ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 20ms (compile: 3ms, render: 18ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 15ms (compile: 2ms, render: 13ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 14ms (compile: 1864µs, render: 12ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 13ms (compile: 2ms, render: 11ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 15ms (compile: 3ms, render: 12ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 11ms (compile: 2ms, render: 9ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 13ms (compile: 1838µs, render: 11ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 12ms (compile: 1446µs, render: 11ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 15ms (compile: 1630µs, render: 14ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 15ms (compile: 5ms, render: 10ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 257ms (compile: 1081µs, render: 256ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 7ms (compile: 3ms, render: 4ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 34ms (compile: 1450µs, render: 32ms)
+ GET /api/video-proxy?url=https%3A%2F%2Fmlb-cuts-diamond.mlb.com%2FFORGE%2F2025%2F2025-08%2F28%2F98b65c29-2cde5ace-b643797e-csvm-diamondgcp-asset_1280x720_59_4000K.mp4 200 in 544ms (compile: 3ms, render: 541ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 170ms (compile: 3ms, render: 167ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 285ms (compile: 1653µs, render: 284ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 74ms (compile: 1596µs, render: 73ms)
+ GET /api/video-proxy?url=https%3A%2F%2Fmlb-cuts-diamond.mlb.com%2FFORGE%2F2025%2F2025-08%2F28%2F98b65c29-2cde5ace-b643797e-csvm-diamondgcp-asset_1280x720_59_4000K.mp4 206 in 411ms (compile: 1456µs, render: 409ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 313ms (compile: 3ms, render: 310ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 363ms (compile: 5ms, render: 358ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 189ms (compile: 1210µs, render: 187ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 82ms (compile: 1815µs, render: 80ms)
+ GET /api/video-proxy?url=https%3A%2F%2Fmlb-cuts-diamond.mlb.com%2FFORGE%2F2025%2F2025-08%2F28%2F98b65c29-2cde5ace-b643797e-csvm-diamondgcp-asset_1280x720_59_4000K.mp4 206 in 1211ms (compile: 1819µs, render: 1209ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 287ms (compile: 1756µs, render: 285ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 196ms (compile: 2ms, render: 194ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 164ms (compile: 1432µs, render: 163ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 62ms (compile: 1427µs, render: 60ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 462ms (compile: 1525µs, render: 460ms)
+ GET /api/studio-clips 200 in 14ms (compile: 1117µs, render: 13ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 143ms (compile: 5ms, render: 138ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 352ms (compile: 1776µs, render: 350ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 275ms (compile: 1396µs, render: 273ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 294ms (compile: 2ms, render: 292ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 150ms (compile: 1129µs, render: 149ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 146ms (compile: 6ms, render: 140ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 276ms (compile: 1689µs, render: 274ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 540ms (compile: 1452µs, render: 539ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 84ms (compile: 1361µs, render: 82ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 210ms (compile: 1330µs, render: 209ms)
+ GET /api/studio-clips 200 in 9ms (compile: 3ms, render: 6ms)
+ GET /api/studio-clips 200 in 6ms (compile: 2ms, render: 4ms)
+ GET /api/studio-clips 200 in 7ms (compile: 3ms, render: 5ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 144ms (compile: 3ms, render: 141ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 255ms (compile: 1259µs, render: 254ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 281ms (compile: 1426µs, render: 279ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 213ms (compile: 1738µs, render: 211ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 252ms (compile: 3ms, render: 249ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 137ms (compile: 1570µs, render: 136ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 225ms (compile: 1085µs, render: 224ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 143ms (compile: 1182µs, render: 142ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 282ms (compile: 1207µs, render: 280ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 447ms (compile: 983µs, render: 446ms)
+ GET /api/studio-clips 200 in 6ms (compile: 2ms, render: 4ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 411ms (compile: 1223µs, render: 410ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 354ms (compile: 2ms, render: 352ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 209ms (compile: 1437µs, render: 208ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 216ms (compile: 1540µs, render: 214ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 71ms (compile: 1796µs, render: 69ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 152ms (compile: 1532µs, render: 150ms)
+ GET /api/studio-clips 200 in 6ms (compile: 2ms, render: 3ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 273ms (compile: 4ms, render: 270ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 372ms (compile: 3ms, render: 370ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 346ms (compile: 4ms, render: 343ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 327ms (compile: 4ms, render: 323ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 132ms (compile: 1731µs, render: 130ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 211ms (compile: 1277µs, render: 210ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 25.0s (compile: 1701µs, render: 25.0s)
+ GET /api/studio-clips 200 in 26ms (compile: 12ms, render: 14ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 7ms (compile: 3ms, render: 4ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 199ms (compile: 1471µs, render: 198ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 343ms (compile: 1172µs, render: 342ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 222ms (compile: 1140µs, render: 221ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 243ms (compile: 3ms, render: 241ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 88ms (compile: 1797µs, render: 86ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 122ms (compile: 3ms, render: 120ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 302ms (compile: 1589µs, render: 300ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 543ms (compile: 1599µs, render: 542ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 62ms (compile: 2ms, render: 60ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 165ms (compile: 1258µs, render: 163ms)
+ GET /game/776560 200 in 130ms (compile: 9ms, render: 121ms)
+ GET /api/game/776560 200 in 514ms (compile: 8ms, render: 505ms)
+ POST /api/game/776560/atbat-video 200 in 487ms (compile: 16ms, render: 471ms)
+ POST /api/game/776560/atbat-video 200 in 491ms (compile: 8ms, render: 483ms)
+ POST /api/game/776560/atbat-video 200 in 459ms (compile: 1741µs, render: 458ms)
+ POST /api/game/776560/atbat-video 200 in 490ms (compile: 1045µs, render: 489ms)
+ POST /api/game/776560/atbat-video 200 in 266ms (compile: 4ms, render: 263ms)
+ POST /api/game/776560/atbat-video 200 in 260ms (compile: 1537µs, render: 258ms)
+ POST /api/game/776560/atbat-video 200 in 311ms (compile: 956µs, render: 310ms)
+ POST /api/game/776560/atbat-video 200 in 325ms (compile: 1441µs, render: 324ms)
+ POST /api/game/776560/atbat-video 200 in 375ms (compile: 3ms, render: 372ms)
+ POST /api/game/776560/atbat-video 200 in 371ms (compile: 1690µs, render: 369ms)
+ POST /api/game/776560/atbat-video 200 in 308ms (compile: 2ms, render: 306ms)
+ POST /api/game/776560/atbat-video 200 in 306ms (compile: 837µs, render: 305ms)
+ POST /api/game/776560/atbat-video 200 in 268ms (compile: 893µs, render: 267ms)
+ POST /api/game/776560/atbat-video 200 in 290ms (compile: 3ms, render: 288ms)
+ POST /api/game/776560/atbat-video 200 in 438ms (compile: 3ms, render: 435ms)
+ POST /api/game/776560/atbat-video 200 in 459ms (compile: 2ms, render: 457ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 194ms (compile: 12ms, render: 182ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 189ms (compile: 15ms, render: 175ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fe980569c-1f20-3168-b9d7-989abf33a4ce.mp4 206 in 168ms (compile: 1650µs, render: 167ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 178ms (compile: 3ms, render: 174ms)
+ GET /api/inning-transition/bot-4 200 in 23ms (compile: 6ms, render: 17ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F53f95ea4-cee0-3613-adcd-470b2b29864f.mp4 206 in 231ms (compile: 7ms, render: 223ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Ffd71e76b-b956-3f99-877f-bf00852f5ac5.mp4 206 in 237ms (compile: 5ms, render: 232ms)
+ GET /api/inning-transition/bot-7 200 in 84ms (compile: 3ms, render: 81ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Faway%2F1316b1ae-372e-3c23-ba37-5d258d03da03.mp4 206 in 273ms (compile: 3ms, render: 270ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb47d564f-34cb-3acb-9a37-0a23b675b5ca.mp4 206 in 251ms (compile: 9ms, render: 242ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 244ms (compile: 36ms, render: 208ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 268ms (compile: 8ms, render: 261ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 273ms (compile: 41ms, render: 233ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Ffd71e76b-b956-3f99-877f-bf00852f5ac5.mp4 206 in 189ms (compile: 1131µs, render: 188ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fe980569c-1f20-3168-b9d7-989abf33a4ce.mp4 206 in 221ms (compile: 3ms, render: 219ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Faway%2F1316b1ae-372e-3c23-ba37-5d258d03da03.mp4 206 in 90ms (compile: 6ms, render: 85ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb47d564f-34cb-3acb-9a37-0a23b675b5ca.mp4 206 in 93ms (compile: 9ms, render: 84ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F53f95ea4-cee0-3613-adcd-470b2b29864f.mp4 206 in 228ms (compile: 4ms, render: 224ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 215ms (compile: 5ms, render: 211ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fe980569c-1f20-3168-b9d7-989abf33a4ce.mp4 206 in 174ms (compile: 5ms, render: 170ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 348ms (compile: 13ms, render: 335ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 365ms (compile: 12ms, render: 353ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Ffd71e76b-b956-3f99-877f-bf00852f5ac5.mp4 206 in 343ms (compile: 1434µs, render: 341ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Faway%2F1316b1ae-372e-3c23-ba37-5d258d03da03.mp4 206 in 336ms (compile: 2ms, render: 333ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F53f95ea4-cee0-3613-adcd-470b2b29864f.mp4 206 in 708ms (compile: 1705µs, render: 706ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb47d564f-34cb-3acb-9a37-0a23b675b5ca.mp4 206 in 1071ms (compile: 3ms, render: 1068ms)
+ POST /api/studio-clips 200 in 16ms (compile: 3ms, render: 13ms)
+ GET /api/studio-clips 200 in 7ms (compile: 2ms, render: 5ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 10ms (compile: 3ms, render: 7ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 197ms (compile: 1012µs, render: 196ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 275ms (compile: 2ms, render: 273ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 185ms (compile: 1012µs, render: 184ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 274ms (compile: 2ms, render: 272ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 118ms (compile: 1699µs, render: 116ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 136ms (compile: 1473µs, render: 134ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 279ms (compile: 897µs, render: 278ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 673ms (compile: 2ms, render: 671ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 248ms (compile: 2ms, render: 245ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 104ms (compile: 1793µs, render: 102ms)
+ GET /api/studio-clips 200 in 21ms (compile: 5ms, render: 16ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 1128ms (compile: 3ms, render: 1125ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 1888ms (compile: 2ms, render: 1886ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 1437ms (compile: 2ms, render: 1435ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 104ms (compile: 1734µs, render: 102ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 743ms (compile: 1042µs, render: 742ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 829ms (compile: 1570µs, render: 828ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 11.0s (compile: 5ms, render: 11.0s)
+ GET /api/studio-clips 200 in 13ms (compile: 3ms, render: 10ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 164ms (compile: 2ms, render: 162ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 661ms (compile: 1071µs, render: 660ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 728ms (compile: 1431µs, render: 726ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 182ms (compile: 2ms, render: 179ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 440ms (compile: 1559µs, render: 438ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 373ms (compile: 3ms, render: 371ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 879ms (compile: 1395µs, render: 877ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 122ms (compile: 1735µs, render: 120ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 973ms (compile: 1433µs, render: 971ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 2.6s (compile: 3ms, render: 2.6s)
+ GET /api/studio-clips 200 in 5ms (compile: 1612µs, render: 3ms)
+ GET /api/studio-clips 200 in 14ms (compile: 4ms, render: 10ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 163ms (compile: 5ms, render: 158ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 145ms (compile: 3ms, render: 142ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 283ms (compile: 2ms, render: 281ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 376ms (compile: 1769µs, render: 374ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 258ms (compile: 2ms, render: 256ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 361ms (compile: 1730µs, render: 359ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 108ms (compile: 2ms, render: 105ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 66ms (compile: 3ms, render: 63ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 111ms (compile: 7ms, render: 104ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 304ms (compile: 4ms, render: 300ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 384ms (compile: 1424µs, render: 383ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 283ms (compile: 1537µs, render: 282ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 165ms (compile: 2ms, render: 163ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 282ms (compile: 1997µs, render: 280ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 15.3s (compile: 1561µs, render: 15.3s)
+ GET /api/studio-clips 200 in 10ms (compile: 3ms, render: 7ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 190ms (compile: 4ms, render: 186ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 531ms (compile: 2ms, render: 529ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 374ms (compile: 2ms, render: 371ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 506ms (compile: 1619µs, render: 505ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 110ms (compile: 2ms, render: 108ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 179ms (compile: 1975µs, render: 177ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 800ms (compile: 2ms, render: 798ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 1901ms (compile: 1729µs, render: 1899ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 818ms (compile: 1486µs, render: 816ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 953ms (compile: 3ms, render: 950ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 358ms (compile: 1898µs, render: 357ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 1477ms (compile: 3ms, render: 1475ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 948ms (compile: 1530µs, render: 947ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 1108ms (compile: 1520µs, render: 1107ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 1140ms (compile: 3ms, render: 1136ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 685ms (compile: 1699µs, render: 683ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 3.7s (compile: 2ms, render: 3.7s)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 900ms (compile: 1364µs, render: 898ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 247ms (compile: 2ms, render: 245ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 382ms (compile: 17ms, render: 365ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 717ms (compile: 1955µs, render: 715ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 555ms (compile: 2ms, render: 553ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 587ms (compile: 1799µs, render: 586ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 727ms (compile: 1468µs, render: 725ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 360ms (compile: 1870µs, render: 358ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 120ms (compile: 1963µs, render: 118ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 3.3s (compile: 2ms, render: 3.3s)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 72ms (compile: 2ms, render: 70ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 289ms (compile: 10ms, render: 279ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 195ms (compile: 1168µs, render: 194ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 209ms (compile: 1377µs, render: 207ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 146ms (compile: 6ms, render: 140ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 360ms (compile: 1508µs, render: 359ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 141ms (compile: 1048µs, render: 140ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 199ms (compile: 2ms, render: 197ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 269ms (compile: 8ms, render: 260ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 221ms (compile: 2ms, render: 219ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 264ms (compile: 4ms, render: 259ms)
+ GET /api/video-proxy?url=https%3A%2F%2Fmlb-cuts-diamond.mlb.com%2FFORGE%2F2025%2F2025-08%2F28%2F98b65c29-2cde5ace-b643797e-csvm-diamondgcp-asset_1280x720_59_4000K.mp4 200 in 20.1s (compile: 2ms, render: 20.1s)
+ GET /api/video-proxy?url=https%3A%2F%2Fmlb-cuts-diamond.mlb.com%2FFORGE%2F2025%2F2025-08%2F28%2F98b65c29-2cde5ace-b643797e-csvm-diamondgcp-asset_1280x720_59_4000K.mp4 206 in 195ms (compile: 2ms, render: 193ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 89s (compile: 1605µs, render: 89s)
+Video proxy error: TypeError: fetch failed
+    at async GET (app/api/video-proxy/route.js:62:22)
+  60 |
+  61 |     // Fetch from upstream with range support
+> 62 |     const response = await fetch(videoUrl, { headers: fetchHeaders });
+     |                      ^
+  63 |
+  64 |     if (!response.ok && response.status !== 206) {
+  65 |       return NextResponse.json( {
+  [cause]: AggregateError: 
+      at ignore-listed frames {
+    code: 'ETIMEDOUT'
+  }
+}
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 500 in 2.0s (compile: 11ms, render: 2.0s)
+Video proxy error: TypeError: fetch failed
+    at async GET (app/api/video-proxy/route.js:62:22)
+  60 |
+  61 |     // Fetch from upstream with range support
+> 62 |     const response = await fetch(videoUrl, { headers: fetchHeaders });
+     |                      ^
+  63 |
+  64 |     if (!response.ok && response.status !== 206) {
+  65 |       return NextResponse.json( {
+  [cause]: AggregateError: 
+      at ignore-listed frames {
+    code: 'ETIMEDOUT'
+  }
+}
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 500 in 1060ms (compile: 2ms, render: 1058ms)
+Video proxy error: TypeError: fetch failed
+    at async GET (app/api/video-proxy/route.js:62:22)
+  60 |
+  61 |     // Fetch from upstream with range support
+> 62 |     const response = await fetch(videoUrl, { headers: fetchHeaders });
+     |                      ^
+  63 |
+  64 |     if (!response.ok && response.status !== 206) {
+  65 |       return NextResponse.json( {
+  [cause]: AggregateError: 
+      at ignore-listed frames {
+    code: 'ETIMEDOUT'
+  }
+}
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 500 in 1102ms (compile: 5ms, render: 1097ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 998ms (compile: 1269µs, render: 997ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 1040ms (compile: 982µs, render: 1039ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 2.6s (compile: 917µs, render: 2.6s)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 2.4s (compile: 3ms, render: 2.4s)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 6.5s (compile: 1109µs, render: 6.5s)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 896ms (compile: 4ms, render: 892ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 23ms (compile: 2ms, render: 21ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 39ms (compile: 2ms, render: 37ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 17ms (compile: 2ms, render: 15ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 48ms (compile: 1047µs, render: 47ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 76ms (compile: 1187µs, render: 75ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 932ms (compile: 3ms, render: 930ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 200 in 27ms (compile: 2ms, render: 25ms)
+Video proxy error: TypeError: fetch failed
+    at async GET (app/api/video-proxy/route.js:62:22)
+  60 |
+  61 |     // Fetch from upstream with range support
+> 62 |     const response = await fetch(videoUrl, { headers: fetchHeaders });
+     |                      ^
+  63 |
+  64 |     if (!response.ok && response.status !== 206) {
+  65 |       return NextResponse.json( {
+  [cause]: AggregateError: 
+      at ignore-listed frames {
+    code: 'ETIMEDOUT'
+  }
+}
+Video proxy error: TypeError: fetch failed
+    at async GET (app/api/video-proxy/route.js:62:22)
+  60 |
+  61 |     // Fetch from upstream with range support
+> 62 |     const response = await fetch(videoUrl, { headers: fetchHeaders });
+     |                      ^
+  63 |
+  64 |     if (!response.ok && response.status !== 206) {
+  65 |       return NextResponse.json( {
+  [cause]: AggregateError: 
+      at ignore-listed frames {
+    code: 'ETIMEDOUT'
+  }
+}
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 500 in 1068ms (compile: 1860µs, render: 1066ms)
+Video proxy error: TypeError: fetch failed
+    at async GET (app/api/video-proxy/route.js:62:22)
+  60 |
+  61 |     // Fetch from upstream with range support
+> 62 |     const response = await fetch(videoUrl, { headers: fetchHeaders });
+     |                      ^
+  63 |
+  64 |     if (!response.ok && response.status !== 206) {
+  65 |       return NextResponse.json( {
+  [cause]: AggregateError: 
+      at ignore-listed frames {
+    code: 'ETIMEDOUT'
+  }
+}
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 500 in 1050ms (compile: 1906µs, render: 1048ms)
+ GET /api/inning-transition/bot-3 200 in 19ms (compile: 8ms, render: 11ms)
+Video proxy error: TypeError: fetch failed
+    at async GET (app/api/video-proxy/route.js:62:22)
+  60 |
+  61 |     // Fetch from upstream with range support
+> 62 |     const response = await fetch(videoUrl, { headers: fetchHeaders });
+     |                      ^
+  63 |
+  64 |     if (!response.ok && response.status !== 206) {
+  65 |       return NextResponse.json( {
+  [cause]: AggregateError: 
+      at ignore-listed frames {
+    code: 'ETIMEDOUT'
+  }
+}
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 500 in 1047ms (compile: 1102µs, render: 1046ms)
+Video proxy error: TypeError: fetch failed
+    at async GET (app/api/video-proxy/route.js:62:22)
+  60 |
+  61 |     // Fetch from upstream with range support
+> 62 |     const response = await fetch(videoUrl, { headers: fetchHeaders });
+     |                      ^
+  63 |
+  64 |     if (!response.ok && response.status !== 206) {
+  65 |       return NextResponse.json( {
+  [cause]: AggregateError: 
+      at ignore-listed frames {
+    code: 'ETIMEDOUT'
+  }
+}
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 500 in 1091ms (compile: 3ms, render: 1088ms)
+Video proxy error: TypeError: fetch failed
+    at async GET (app/api/video-proxy/route.js:62:22)
+  60 |
+  61 |     // Fetch from upstream with range support
+> 62 |     const response = await fetch(videoUrl, { headers: fetchHeaders });
+     |                      ^
+  63 |
+  64 |     if (!response.ok && response.status !== 206) {
+  65 |       return NextResponse.json( {
+  [cause]: AggregateError: 
+      at ignore-listed frames {
+    code: 'ETIMEDOUT'
+  }
+}
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 500 in 1048ms (compile: 2ms, render: 1046ms)
+Video proxy error: TypeError: fetch failed
+    at async GET (app/api/video-proxy/route.js:62:22)
+  60 |
+  61 |     // Fetch from upstream with range support
+> 62 |     const response = await fetch(videoUrl, { headers: fetchHeaders });
+     |                      ^
+  63 |
+  64 |     if (!response.ok && response.status !== 206) {
+  65 |       return NextResponse.json( {
+  [cause]: AggregateError: 
+      at ignore-listed frames {
+    code: 'ETIMEDOUT'
+  }
+}
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fe980569c-1f20-3168-b9d7-989abf33a4ce.mp4 500 in 1052ms (compile: 2ms, render: 1050ms)
+Video proxy error: TypeError: fetch failed
+    at async GET (app/api/video-proxy/route.js:62:22)
+  60 |
+  61 |     // Fetch from upstream with range support
+> 62 |     const response = await fetch(videoUrl, { headers: fetchHeaders });
+     |                      ^
+  63 |
+  64 |     if (!response.ok && response.status !== 206) {
+  65 |       return NextResponse.json( {
+  [cause]: AggregateError: 
+      at ignore-listed frames {
+    code: 'ETIMEDOUT'
+  }
+}
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 500 in 1052ms (compile: 1317µs, render: 1050ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 2.2s (compile: 1704µs, render: 2.2s)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fe980569c-1f20-3168-b9d7-989abf33a4ce.mp4 206 in 2.3s (compile: 976µs, render: 2.3s)
+Video proxy error: TypeError: fetch failed
+    at async GET (app/api/video-proxy/route.js:62:22)
+  60 |
+  61 |     // Fetch from upstream with range support
+> 62 |     const response = await fetch(videoUrl, { headers: fetchHeaders });
+     |                      ^
+  63 |
+  64 |     if (!response.ok && response.status !== 206) {
+  65 |       return NextResponse.json( {
+  [cause]: AggregateError: 
+      at ignore-listed frames {
+    code: 'ETIMEDOUT'
+  }
+}
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 500 in 1061ms (compile: 4ms, render: 1057ms)
+Video proxy error: TypeError: fetch failed
+    at async GET (app/api/video-proxy/route.js:62:22)
+  60 |
+  61 |     // Fetch from upstream with range support
+> 62 |     const response = await fetch(videoUrl, { headers: fetchHeaders });
+     |                      ^
+  63 |
+  64 |     if (!response.ok && response.status !== 206) {
+  65 |       return NextResponse.json( {
+  [cause]: AggregateError: 
+      at ignore-listed frames {
+    code: 'ETIMEDOUT'
+  }
+}
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 500 in 1052ms (compile: 1716µs, render: 1051ms)
+Video proxy error: TypeError: fetch failed
+    at async GET (app/api/video-proxy/route.js:62:22)
+  60 |
+  61 |     // Fetch from upstream with range support
+> 62 |     const response = await fetch(videoUrl, { headers: fetchHeaders });
+     |                      ^
+  63 |
+  64 |     if (!response.ok && response.status !== 206) {
+  65 |       return NextResponse.json( {
+  [cause]: AggregateError: 
+      at ignore-listed frames {
+    code: 'ETIMEDOUT'
+  }
+}
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 500 in 1082ms (compile: 2ms, render: 1080ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 3.8s (compile: 2ms, render: 3.8s)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 1094ms (compile: 1156µs, render: 1092ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 2.2s (compile: 965µs, render: 2.2s)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 411ms (compile: 1084µs, render: 410ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 708ms (compile: 2ms, render: 705ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 1216ms (compile: 1444µs, render: 1215ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F2fab6bb1-bdba-36af-8f54-3a9ccbe393f0.mp4 206 in 4.1s (compile: 3ms, render: 4.1s)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 1351ms (compile: 976µs, render: 1350ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 1721ms (compile: 2ms, render: 1719ms)
+Video proxy error: TypeError: fetch failed
+    at async GET (app/api/video-proxy/route.js:62:22)
+  60 |
+  61 |     // Fetch from upstream with range support
+> 62 |     const response = await fetch(videoUrl, { headers: fetchHeaders });
+     |                      ^
+  63 |
+  64 |     if (!response.ok && response.status !== 206) {
+  65 |       return NextResponse.json( {
+  [cause]: AggregateError: 
+      at ignore-listed frames {
+    code: 'ETIMEDOUT'
+  }
+}
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 500 in 1083ms (compile: 2ms, render: 1081ms)
+Video proxy error: TypeError: fetch failed
+    at async GET (app/api/video-proxy/route.js:62:22)
+  60 |
+  61 |     // Fetch from upstream with range support
+> 62 |     const response = await fetch(videoUrl, { headers: fetchHeaders });
+     |                      ^
+  63 |
+  64 |     if (!response.ok && response.status !== 206) {
+  65 |       return NextResponse.json( {
+  [cause]: AggregateError: 
+      at ignore-listed frames {
+    code: 'ETIMEDOUT'
+  }
+}
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 500 in 1054ms (compile: 1129µs, render: 1053ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2Fb7eaad79-4201-32e7-83e5-9c4a65a9c0bb.mp4 206 in 4.6s (compile: 1554µs, render: 4.6s)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 1114ms (compile: 1064µs, render: 1113ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 1411ms (compile: 1119µs, render: 1409ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 1556ms (compile: 1116µs, render: 1554ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 1132ms (compile: 1251µs, render: 1131ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 1701ms (compile: 3ms, render: 1697ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 2.9s (compile: 2ms, render: 2.9s)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 1957ms (compile: 4ms, render: 1953ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 2.4s (compile: 3ms, render: 2.4s)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 1769ms (compile: 5ms, render: 1764ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 1286ms (compile: 3ms, render: 1283ms)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 2.0s (compile: 1375µs, render: 2.0s)
+ GET /api/video-proxy?url=https%3A%2F%2Ffastball-clips.mlb.com%2F776560%2Fhome%2F9439988b-2214-371d-8a04-0fbbe20e5933.mp4 206 in 30.8s (compile: 1225µs, render: 30.8s)
