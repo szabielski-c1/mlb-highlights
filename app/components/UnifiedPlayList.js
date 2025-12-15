@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useCallback, useRef, useMemo } from 'react';
 import TranscriptEditor from './TranscriptEditor';
-import { convertAndProxyClips } from '@/lib/remotion-utils';
+import { VideoEditor } from './editor';
 
 /**
  * Determine if an at-bat is a key play (highlight-worthy)
@@ -378,8 +378,17 @@ export default function UnifiedPlayList({ atBats, gamePk, titleCardUrl }) {
   // Key: "top-1", "bot-4", etc. Value: true/false
   const [activeTransitions, setActiveTransitions] = useState({});
 
-  // Editor mode: 'quick' for direct generation, 'timeline' for Remotion editor
+  // Editor mode: 'quick' for direct generation, 'timeline' for visual timeline editor
   const [editorMode, setEditorMode] = useState('quick');
+
+  // Timeline playhead position (for syncing with VideoEditor)
+  const [timelinePlayhead, setTimelinePlayhead] = useState(0);
+
+  // Currently highlighted clip from timeline (for scrolling to in transcript list)
+  const [highlightedClipId, setHighlightedClipId] = useState(null);
+
+  // Refs for scrolling to plays
+  const playRefs = useRef({});
 
 
   // Video refs and playback state for preview
@@ -1045,19 +1054,40 @@ export default function UnifiedPlayList({ atBats, gamePk, titleCardUrl }) {
     });
   }, []);
 
-  // Build clips for Remotion editor (memoized)
-  const remotionClips = useMemo(() => {
-    // Build clips in the same order as handleGenerateVideo
-    const clipsForGeneration = [];
-
-    // Add title card at the beginning if available
-    if (titleCardUrl) {
-      clipsForGeneration.push({
-        id: 'title-card',
-        videoUrl: titleCardUrl,
-        isTitleCard: true
-      });
+  // Handle clip selection from timeline - scroll to and highlight the play
+  const handleTimelineClipSelect = useCallback((clipId) => {
+    // Skip if it's a transition or title card
+    if (clipId?.startsWith('transition-') || clipId === 'title-card') {
+      return;
     }
+
+    // Set the highlighted clip
+    setHighlightedClipId(clipId);
+
+    // Scroll to the play in the transcript list
+    const playRef = playRefs.current[clipId];
+    if (playRef) {
+      playRef.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    // If the clip isn't selected yet, auto-expand it so user can see the transcript
+    if (!selectedKeys.has(clipId)) {
+      // Find the at-bat for this clip and select it
+      const ab = atBats.find(a => getAtBatKey(a) === clipId);
+      if (ab) {
+        toggleSelection(ab);
+      }
+    }
+
+    // Clear highlight after a short delay
+    setTimeout(() => {
+      setHighlightedClipId(null);
+    }, 2000);
+  }, [selectedKeys, atBats]);
+
+  // Build clips for VideoEditor timeline
+  const timelineClips = useMemo(() => {
+    const clips = [];
 
     // Group selected plays by inning for proper ordering
     const selectedByInning = {};
@@ -1079,24 +1109,14 @@ export default function UnifiedPlayList({ atBats, gamePk, titleCardUrl }) {
       return halfA === 'top' ? -1 : 1;
     });
 
-    // Build the final clip list with transitions
-    let isFirstInning = true;
+    // Build clips list with transitions
+    let isFirstInning = true; // Track if this is the first inning (skip transition after title card)
     for (const inningKey of sortedInningKeys) {
       const { halfInning, inning, plays } = selectedByInning[inningKey];
       const transitionKey = getTransitionKey(halfInning, inning);
 
-      // Add transition clip if active, but skip the first one if we have a title card
-      // (title card already serves as the intro, no need for immediate inning transition)
-      if (activeTransitions[transitionKey] && !(isFirstInning && titleCardUrl)) {
-        clipsForGeneration.push({
-          id: `transition-${transitionKey}`,
-          isTransition: true,
-          transitionKey: transitionKey
-        });
-      }
-      isFirstInning = false;
-
-      // Add the plays
+      // First, build the play clips for this inning to check if any are valid
+      const inningPlayClips = [];
       for (const ab of plays) {
         const key = getAtBatKey(ab);
         const video = videoCache[key];
@@ -1104,20 +1124,75 @@ export default function UnifiedPlayList({ atBats, gamePk, titleCardUrl }) {
         const feedType = tData.feedType || getPreferredFeed(ab, video);
         const videoUrl = getVideoUrlForFeed(video, feedType);
 
-        if (tData.selectedWords?.length > 0 && videoUrl) {
-          clipsForGeneration.push({
+        // Calculate duration from selected words (or use full video duration as fallback)
+        const selectedDuration = calculateSelectedDuration(tData.transcript, tData.selectedWords);
+
+        // Get video duration as fallback (from playback data if available)
+        const playback = video?.playbacks?.find(p => p.name === 'mp4Avc');
+        const fullDuration = playback?.duration ? parseFloat(playback.duration) / 1000 : 10; // Default 10s
+
+        // Use selected duration if available, otherwise full video duration
+        const clipDuration = selectedDuration > 0 ? selectedDuration : fullDuration;
+
+        if (videoUrl && clipDuration > 0) {
+          // Calculate source start/end from selected words
+          const selectedWords = tData.selectedWords || [];
+          const transcript = tData.transcript || [];
+          let sourceStart = 0;
+          let sourceEnd = clipDuration;
+
+          if (selectedWords.length > 0 && transcript.length > 0) {
+            const sortedIndices = [...selectedWords].sort((a, b) => a - b);
+            const firstWord = transcript[sortedIndices[0]];
+            const lastWord = transcript[sortedIndices[sortedIndices.length - 1]];
+            if (firstWord) sourceStart = firstWord.start || 0;
+            if (lastWord) sourceEnd = lastWord.end || sourceEnd;
+          }
+
+          inningPlayClips.push({
             id: key,
-            videoUrl,
-            transcript: tData.transcript || [],
-            selectedWords: tData.selectedWords || []
+            videoUrl: videoUrl.includes('/api/video-proxy') ? videoUrl : `/api/video-proxy?url=${encodeURIComponent(videoUrl)}`,
+            duration: clipDuration,
+            label: `${ab.batter.name} - ${ab.result}`,
+            sourceStart,
+            sourceEnd,
+            transcriptId: key,
+            // Store transcript info for timeline↔transcript sync
+            transcript: transcript,
+            selectedWords: selectedWords,
+            // Flag if this is using full duration (not yet transcribed)
+            isPendingTranscript: selectedDuration === 0,
           });
         }
       }
+
+      // Only add transition if there are valid play clips to show for this inning
+      // This prevents orphaned transitions when video data hasn't loaded yet
+      if (inningPlayClips.length > 0) {
+        // Add transition if active, but skip for first inning (title card leads directly into first play)
+        const shouldAddTransition = activeTransitions[transitionKey] && !isFirstInning;
+        console.log(`Inning ${transitionKey}: activeTransitions=${activeTransitions[transitionKey]}, isFirstInning=${isFirstInning}, shouldAdd=${shouldAddTransition}`);
+
+        if (shouldAddTransition) {
+          clips.push({
+            id: `transition-${transitionKey}`,
+            isTransition: true,
+            transitionKey: transitionKey,
+            duration: 2, // Transition duration
+            label: transitionKey.replace('-', ' ').toUpperCase(),
+          });
+        }
+
+        // Add the play clips
+        clips.push(...inningPlayClips);
+
+        // After first inning with valid clips, allow transitions
+        isFirstInning = false;
+      }
     }
 
-    // Convert to Remotion format with proxied URLs
-    return convertAndProxyClips(clipsForGeneration);
-  }, [atBats, selectedKeys, videoCache, transcriptData, activeTransitions, titleCardUrl]);
+    return clips;
+  }, [atBats, selectedKeys, videoCache, transcriptData, activeTransitions]);
 
   // Render a single play row with inline video/transcript when selected
   const renderPlay = (ab, isKeyPlay) => {
@@ -1131,11 +1206,17 @@ export default function UnifiedPlayList({ atBats, gamePk, titleCardUrl }) {
     const videoUrl = getVideoUrlForFeed(video, feedType);
     const selectedDuration = calculateSelectedDuration(tData.transcript, tData.selectedWords);
 
+    // Check if this play is highlighted from timeline selection
+    const isHighlighted = highlightedClipId === key;
+
     return (
       <div
         key={key}
+        ref={(el) => { playRefs.current[key] = el; }}
         className={`transition-all border-l-4 ${
-          isSelected
+          isHighlighted
+            ? 'bg-yellow-500/30 border-yellow-500 ring-2 ring-yellow-500/50'
+            : isSelected
             ? 'bg-slate-700/50 border-blue-500'
             : 'bg-gray-800/50 border-transparent hover:bg-gray-700/50'
         }`}
@@ -1383,7 +1464,7 @@ export default function UnifiedPlayList({ atBats, gamePk, titleCardUrl }) {
 
         <div className="flex items-center gap-3">
           {/* Editor mode toggle */}
-          {selectedCount > 0 && remotionClips.length > 0 && (
+          {selectedCount > 0 && (
             <div className="flex rounded-lg overflow-hidden border border-gray-600">
               <button
                 onClick={() => setEditorMode('quick')}
@@ -1396,20 +1477,20 @@ export default function UnifiedPlayList({ atBats, gamePk, titleCardUrl }) {
                 Quick
               </button>
               <button
-                onClick={() => setEditorMode('studio')}
+                onClick={() => setEditorMode('timeline')}
                 className={`px-3 py-1.5 text-sm font-medium transition-colors ${
-                  editorMode === 'studio'
-                    ? 'bg-purple-600 text-white'
+                  editorMode === 'timeline'
+                    ? 'bg-green-600 text-white'
                     : 'bg-gray-700 text-gray-300 hover:bg-gray-600'
                 }`}
               >
-                Studio
+                Timeline
               </button>
             </div>
           )}
 
-          {/* Generate video button - only show in quick mode */}
-          {selectedCount > 0 && editorMode === 'quick' && (
+          {/* Generate video button - show in quick and timeline modes */}
+          {selectedCount > 0 && (editorMode === 'quick' || editorMode === 'timeline') && (
             <button
               onClick={handleGenerateVideo}
               disabled={totalSelectedDuration < 1 || isGenerating || transcribingCount > 0}
@@ -1450,69 +1531,21 @@ export default function UnifiedPlayList({ atBats, gamePk, titleCardUrl }) {
         </div>
       )}
 
-      {/* Remotion Studio (Full Editor) */}
-      {editorMode === 'studio' && remotionClips.length > 0 && !isGenerating && (
-        <div className="mb-6 bg-gray-900 rounded-lg p-6">
-          <div className="text-center">
-            <div className="mb-4">
-              <svg className="w-16 h-16 mx-auto text-purple-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-              </svg>
-            </div>
-            <h3 className="text-xl font-semibold text-white mb-2">Remotion Studio</h3>
-            <p className="text-gray-400 mb-6 max-w-md mx-auto">
-              Open the full Remotion Studio editor with complete timeline controls,
-              zoom, scrubbing, and frame-by-frame editing. Your {remotionClips.length} clips
-              will be loaded automatically.
-            </p>
-            <div className="flex flex-col items-center gap-3">
-              <button
-                onClick={async () => {
-                  try {
-                    // Convert relative URLs to absolute URLs for Studio (runs on different port)
-                    // Studio on port 3001 needs full URLs to access our proxy on port 3000
-                    const clipsForStudio = remotionClips.map(clip => {
-                      let videoUrl = clip.videoUrl;
-
-                      // Make all relative URLs absolute so Studio can access them
-                      if (videoUrl.startsWith('/')) {
-                        videoUrl = `${window.location.origin}${videoUrl}`;
-                      }
-
-                      return { ...clip, videoUrl };
-                    });
-
-                    // Save clips to file for Studio to read
-                    const response = await fetch('/api/studio-clips', {
-                      method: 'POST',
-                      headers: { 'Content-Type': 'application/json' },
-                      body: JSON.stringify({
-                        clips: clipsForStudio,
-                        gameInfo: { gamePk }
-                      })
-                    });
-                    if (!response.ok) throw new Error('Failed to save clips');
-
-                    // Open Remotion Studio in a new tab
-                    // Note: Studio must be running separately via `npm run studio`
-                    window.open('http://localhost:3001', '_blank');
-                  } catch (error) {
-                    console.error('Error launching studio:', error);
-                    alert('Make sure Remotion Studio is running: npm run studio');
-                  }
-                }}
-                className="px-6 py-3 bg-purple-600 hover:bg-purple-500 text-white font-medium rounded-lg flex items-center gap-2 transition-colors"
-              >
-                <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                </svg>
-                Open Remotion Studio
-              </button>
-              <p className="text-xs text-gray-500">
-                Requires Studio to be running: <code className="bg-gray-800 px-2 py-0.5 rounded">npm run studio</code>
-              </p>
-            </div>
-          </div>
+      {/* Timeline Editor View */}
+      {editorMode === 'timeline' && timelineClips.length > 0 && !isGenerating && (
+        <div className="mb-6">
+          <VideoEditor
+            clips={timelineClips}
+            activeTransitions={activeTransitions}
+            titleCardUrl={titleCardUrl}
+            gamePk={gamePk}
+            onClipSelectionChange={(clipId, newSegmentIndices) => {
+              // This will be implemented in Phase 2 for timeline→transcript sync
+              console.log('Timeline clip selection changed:', clipId, newSegmentIndices);
+            }}
+            onPlayheadChange={setTimelinePlayhead}
+            onTimelineClipSelect={handleTimelineClipSelect}
+          />
         </div>
       )}
 

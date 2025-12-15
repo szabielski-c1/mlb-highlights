@@ -35,9 +35,10 @@ export async function GET(request, { params }) {
 
     const videoPath = path.join(process.cwd(), 'innings', `${inning}.mp4`);
 
-    // Check if file exists
+    // Check if file exists and get stats
+    let stats;
     try {
-      await fs.access(videoPath);
+      stats = await fs.stat(videoPath);
     } catch {
       return NextResponse.json(
         { error: `Transition video not found: ${inning}` },
@@ -45,18 +46,49 @@ export async function GET(request, { params }) {
       );
     }
 
-    // Read the video file
+    const fileSize = stats.size;
+    const range = request.headers.get('range');
+
+    // Handle range requests for video seeking
+    if (range) {
+      const parts = range.replace(/bytes=/, '').split('-');
+      const start = parseInt(parts[0], 10);
+      const end = parts[1] ? parseInt(parts[1], 10) : fileSize - 1;
+      const chunkSize = end - start + 1;
+
+      // Read only the requested range
+      const fileHandle = await fs.open(videoPath, 'r');
+      const buffer = Buffer.alloc(chunkSize);
+      await fileHandle.read(buffer, 0, chunkSize, start);
+      await fileHandle.close();
+
+      return new NextResponse(buffer, {
+        status: 206,
+        headers: {
+          'Content-Type': 'video/mp4',
+          'Content-Length': chunkSize.toString(),
+          'Content-Range': `bytes ${start}-${end}/${fileSize}`,
+          'Accept-Ranges': 'bytes',
+          'Cache-Control': 'public, max-age=31536000, immutable',
+          'Access-Control-Allow-Origin': '*',
+          'Access-Control-Allow-Methods': 'GET, HEAD, OPTIONS',
+          'Access-Control-Expose-Headers': 'Content-Length, Content-Range',
+        },
+      });
+    }
+
+    // No range request - return full file
     const videoBuffer = await fs.readFile(videoPath);
 
-    // Return video with proper headers (including CORS for Studio access)
     return new NextResponse(videoBuffer, {
       headers: {
         'Content-Type': 'video/mp4',
         'Content-Length': videoBuffer.length.toString(),
+        'Accept-Ranges': 'bytes',
         'Cache-Control': 'public, max-age=31536000, immutable',
         'Access-Control-Allow-Origin': '*',
         'Access-Control-Allow-Methods': 'GET, HEAD, OPTIONS',
-        'Access-Control-Expose-Headers': 'Content-Length',
+        'Access-Control-Expose-Headers': 'Content-Length, Content-Range',
       },
     });
   } catch (error) {

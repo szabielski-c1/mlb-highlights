@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 
 /**
  * Proxy MLB video URLs to add required headers
- * Supports range requests for efficient video streaming (required by Remotion)
+ * Supports range requests for efficient video streaming
  * GET /api/video-proxy?url=<encoded-video-url>
  */
 export async function GET(request) {
